@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蚕己Blog - 30歳過ぎてニュージーランに行ったら永住することになった話</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- メインコンテナ -->
+    <div class="blog">
+        <!-- ヒーローセクション（トップ） -->
+        <section class="blog__hero" id="top">
+            <!-- 背景画像 -->
+            <div class="blog__hero-background">
+                <img src="img/hero-background.png" alt="" class="blog__hero-image">
+            </div>
+            
+            <!-- ナビゲーションメニュー（固定位置） -->
+            <nav class="blog__nav">
+                <div class="blog__nav-wrapper">
+                    <div class="blog__nav-logo">
+                        <div class="blog__nav-logo-wrapper">
+                            <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-white">
+                            <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-black">
+                        </div>
+                    </div>
+                    <ul class="blog__nav-menu">
+                        <li><a href="#top" class="blog__nav-link">TOP</a></li>
+                        <li><a href="#new" class="blog__nav-link">NEW</a></li>
+                        <li><a href="#category" class="blog__nav-link">CATEGORY</a></li>
+                        <li><a href="#search" class="blog__nav-link">SEARCH</a></li>
+                        <li><a href="#contact" class="blog__nav-link">CONTACT</a></li>
+                    </ul>
+                    <div class="blog__nav-right">
+                        <div class="blog__nav-search">
+                            <div class="blog__nav-search-wrapper">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-white">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-black">
+                            </div>
+                        </div>
+                        <button class="blog__nav-hamburger" aria-label="メニューを開く">
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+            
+            <!-- ハンバーガーメニューオーバーレイ -->
+            <div class="blog__nav-overlay" id="navOverlay">
+                <div class="blog__nav-overlay-content">
+                    <ul class="blog__nav-overlay-menu">
+                        <li><a href="#top" class="blog__nav-overlay-link">TOP</a></li>
+                        <li><a href="#new" class="blog__nav-overlay-link">NEW</a></li>
+                        <li><a href="#category" class="blog__nav-overlay-link">CATEGORY</a></li>
+                        <li><a href="#search" class="blog__nav-overlay-link">SEARCH</a></li>
+                        <li><a href="#contact" class="blog__nav-overlay-link">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- ヘッダーコンテンツ -->
+            <div class="blog__hero-content">
+                <div class="blog__hero-container">
+                    <div class="blog__hero-text">
+                        <h1 class="blog__title">蚕己Blog</h1>
+                        <p class="blog__subtitle">～03歳過ぎてニュージーランに行ったら永住することになった話～</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- スクロールダウンインジケーター -->
+            <div class="blog__scroll-indicator">
+                <p class="blog__scroll-text">SCROLL DOWN</p>
+                <div class="blog__scroll-union">
+                    <div class="blog__scroll-line"></div>
+                    <div class="blog__scroll-circle"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 自己紹介セクション --> 
+        <section class="blog__about-section" id="about">
+            <div class="blog__about">
+                <div class="blog__about-image">
+                    <img src="img/about-image.png" alt="About" class="blog__about-image-img">
+                </div>
+                <p class="blog__about-text">自己紹介</p>
+            </div>
+        </section>
+
+        <!-- NEWセクション -->
+        <section class="blog__new-section" id="new">
+            <h2 class="blog__new-title">NEW</h2>
+            <div class="blog__new-container">
+                <div class="blog__new-articles">
+                    <article class="blog__new-article">
+                        <div class="blog__new-article-image">
+                            <img src="img/article-new-1.png" alt="New Article 1">
+                        </div>
+                        <div class="blog__new-article-content">
+                            <div class="blog__new-article-meta">
+                                <span class="blog__new-article-date">2025.01.01</span>
+                                <span class="blog__new-article-separator">|</span>
+                                <span class="blog__new-article-category">LIFE</span>
+                            </div>
+                            <div class="blog__new-article-title-row">
+                                <span class="blog__article-tag-badge">申請</span>
+                                <h3 class="blog__new-article-title">新着記事タイトル1</h3>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog__new-article">
+                        <div class="blog__new-article-image">
+                            <img src="img/article-new-2.png" alt="New Article 2">
+                        </div>
+                        <div class="blog__new-article-content">
+                            <div class="blog__new-article-meta">
+                                <span class="blog__new-article-date">2025.01.01</span>
+                                <span class="blog__new-article-separator">|</span>
+                                <span class="blog__new-article-category">LIFE</span>
+                            </div>
+                            <div class="blog__new-article-title-row">
+                                <span class="blog__article-tag-badge">申請</span>
+                                <h3 class="blog__new-article-title">新着記事タイトル2</h3>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog__new-article">
+                        <div class="blog__new-article-image">
+                            <img src="img/article-new-3.png" alt="New Article 3">
+                        </div>
+                        <div class="blog__new-article-content">
+                            <div class="blog__new-article-meta">
+                                <span class="blog__new-article-date">2025.01.01</span>
+                                <span class="blog__new-article-separator">|</span>
+                                <span class="blog__new-article-category">LIFE</span>
+                            </div>
+                            <div class="blog__new-article-title-row">
+                                <span class="blog__article-tag-badge">申請</span>
+                                <h3 class="blog__new-article-title">新着記事タイトル3</h3>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="blog__new-footer">
+                    <div class="blog__more-link">
+                        <div class="blog__more-line"></div>
+                        <span class="blog__more-text">もっとみる</span>
+                        <div class="blog__more-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- POPULARセクション -->
+        <section class="blog__popular-section" id="new">
+            <h2 class="blog__popular-title">POPULAR</h2>
+            <div class="blog__popular-container">
+                <div class="blog__popular-articles">
+                    <article class="blog__popular-article">
+                        <div class="blog__popular-article-image">
+                            <img src="img/article-popular-1.png" alt="Popular Article 1">
+                            <img src="img/ranking1.svg" alt="Ranking 1" class="blog__popular-ranking-image">
+                        </div>
+                        <div class="blog__popular-article-content">
+                            <div class="blog__popular-article-meta">
+                                <span class="blog__popular-article-date">2025.01.01</span>
+                                <span class="blog__popular-article-separator">|</span>
+                                <span class="blog__popular-article-category">VISA</span>
+                            </div>
+                            <div class="blog__popular-article-title-row">
+                                <span class="blog__article-tag-badge">申請</span>
+                                <h3 class="blog__popular-article-title">申請</h3>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog__popular-article">
+                        <div class="blog__popular-article-image">
+                            <img src="img/article-popular-2.png" alt="Popular Article 2">
+                            <img src="img/ranking2.svg" alt="Ranking 2" class="blog__popular-ranking-image">
+                        </div>
+                        <div class="blog__popular-article-content">
+                            <div class="blog__popular-article-meta">
+                                <span class="blog__popular-article-date">2025.01.01</span>
+                                <span class="blog__popular-article-separator">|</span>
+                                <span class="blog__popular-article-category">ESSAY</span>
+                            </div>
+                            <div class="blog__popular-article-title-row">
+                                <span class="blog__article-tag-badge">？？？</span>
+                                <h3 class="blog__popular-article-title">日本は本当に安全なのか？</h3>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog__popular-article">
+                        <div class="blog__popular-article-image">
+                            <img src="img/article-popular-3.png" alt="Popular Article 3">
+                            <img src="img/ranking3.svg" alt="Ranking 3" class="blog__popular-ranking-image">
+                        </div>
+                        <div class="blog__popular-article-content">
+                            <div class="blog__popular-article-meta">
+                                <span class="blog__popular-article-date">2025.01.01</span>
+                                <span class="blog__popular-article-separator">|</span>
+                                <span class="blog__popular-article-category">COFFEE</span>
+                            </div>
+                            <div class="blog__popular-article-title-row">
+                                <span class="blog__article-tag-badge">飲み方</span>
+                                <h3 class="blog__popular-article-title">ブラックコーヒー</h3>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="blog__popular-footer">
+                    <div class="blog__more-link">
+                        <div class="blog__more-line"></div>
+                        <span class="blog__more-text">もっとみる</span>
+                        <div class="blog__more-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORYセクション -->
+        <section class="blog__category-section" id="category">
+            <h2 class="blog__category-title">CATEGORY</h2>
+        </section>
+
+        <!-- 記事カードセクション（LIFE, EXPLORE, VISA, COFFEE, PLANTS and ANIMALS, ESSAY） -->
+        <section class="blog__articles-section">
+            <div class="blog__articles-container">
+                <!-- LIFEカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">LIFE</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-life-1.png" alt="Article 1" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">LIFE</span>
+                                <h4 class="blog__article-title">記事タイトル1</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-life-2.png" alt="Article 2" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">LIFE</span>
+                                <h4 class="blog__article-title">記事タイトル2</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-life-3.png" alt="Article 3" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">LIFE</span>
+                                <h4 class="blog__article-title">記事タイトル3</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-life-4.png" alt="Article 4" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">LIFE</span>
+                                <h4 class="blog__article-title">記事タイトル4</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- EXPLOREカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">EXPLORE</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-explore-1.png" alt="Article 5" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">EXPLORE</span>
+                                <h4 class="blog__article-title">記事タイトル5</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-explore-2.png" alt="Article 6" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">EXPLORE</span>
+                                <h4 class="blog__article-title">記事タイトル6</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-explore-3.png" alt="Article 7" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">EXPLORE</span>
+                                <h4 class="blog__article-title">記事タイトル7</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-explore-4.png" alt="Article 8" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">EXPLORE</span>
+                                <h4 class="blog__article-title">記事タイトル8</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- VISAカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">VISA</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-visa-1.png" alt="Article 9" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">VISA</span>
+                                <h4 class="blog__article-title">記事タイトル9</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-visa-2.png" alt="Article 10" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">VISA</span>
+                                <h4 class="blog__article-title">記事タイトル10</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-visa-3.png" alt="Article 11" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">VISA</span>
+                                <h4 class="blog__article-title">記事タイトル11</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-visa-4.png" alt="Article 12" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">VISA</span>
+                                <h4 class="blog__article-title">記事タイトル12</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- COFFEEカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">COFFEE</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-coffee-1.png" alt="Article 13" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">COFFEE</span>
+                                <h4 class="blog__article-title">記事タイトル13</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-coffee-2.png" alt="Article 14" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">COFFEE</span>
+                                <h4 class="blog__article-title">記事タイトル14</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-coffee-3.png" alt="Article 15" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">COFFEE</span>
+                                <h4 class="blog__article-title">記事タイトル15</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-coffee-4.png" alt="Article 16" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">COFFEE</span>
+                                <h4 class="blog__article-title">記事タイトル16</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- PLANTS and ANIMALSカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">PLANTS and ANIMALS</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-plants-1.png" alt="Article 17" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">PLANTS and ANIMALS</span>
+                                <h4 class="blog__article-title">記事タイトル17</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-plants-2.png" alt="Article 18" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">PLANTS and ANIMALS</span>
+                                <h4 class="blog__article-title">記事タイトル18</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-plants-3.png" alt="Article 19" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">PLANTS and ANIMALS</span>
+                                <h4 class="blog__article-title">記事タイトル19</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-plants-4.png" alt="Article 20" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">PLANTS and ANIMALS</span>
+                                <h4 class="blog__article-title">記事タイトル20</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- ESSAYカテゴリー -->
+                <div class="blog__category-card">
+                    <div class="blog__category-card-header">
+                        <h3 class="blog__category-card-title">ESSAY</h3>
+                    </div>
+                    <div class="blog__category-card-articles">
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-essay-1.png" alt="Article 21" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">ESSAY</span>
+                                <h4 class="blog__article-title">記事タイトル21</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-essay-2.png" alt="Article 22" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">ESSAY</span>
+                                <h4 class="blog__article-title">記事タイトル22</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-essay-3.png" alt="Article 23" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">ESSAY</span>
+                                <h4 class="blog__article-title">記事タイトル23</h4>
+                            </div>
+                        </article>
+                        <article class="blog__article-card">
+                            <div class="blog__article-image-wrapper">
+                                <img src="img/article-essay-4.png" alt="Article 24" class="blog__article-image">
+                            </div>
+                            <span class="blog__article-date">2025.01.01</span>
+                            <div class="blog__article-title-row">
+                                <span class="blog__article-tag-badge">ESSAY</span>
+                                <h4 class="blog__article-title">記事タイトル24</h4>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="blog__category-card-footer">
+                        <div class="blog__more-link">
+                            <div class="blog__more-line"></div>
+                            <span class="blog__more-text">もっとみる</span>
+                            <div class="blog__more-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEARCHセクション -->
+        <section class="blog__search-section" id="search">
+            <div class="blog__search-container">
+                <h2 class="blog__search-title">SEARCH</h2>
+                <div class="blog__search-content">
+                    <div class="blog__search-box-wrapper">
+                        <div class="blog__search-box">
+                            <input type="text" class="blog__search-input" placeholder="">
+                            <img src="img/search-icon.svg" alt="Search" class="blog__search-box-icon">
+                        </div>
+                    </div>
+                    <div class="blog__search-tags">
+                        <div class="blog__search-tags-row">
+                            <span class="blog__search-tag">家事</span>
+                            <span class="blog__search-tag">家具</span>
+                            <span class="blog__search-tag">仕事探し</span>
+                            <span class="blog__search-tag">銀行口座</span>
+                            <span class="blog__search-tag">現金</span>
+                            <span class="blog__search-tag">薬局と薬</span>
+                            <span class="blog__search-tag">病院</span>
+                        </div>
+                        <div class="blog__search-tags-row">
+                            <span class="blog__search-tag">医療保険</span>
+                            <span class="blog__search-tag">スーパー</span>
+                            <span class="blog__search-tag">お酒</span>
+                            <span class="blog__search-tag">化粧品</span>
+                            <span class="blog__search-tag">災害</span>
+                            <span class="blog__search-tag">ニュージーランド英語</span>
+                            <span class="blog__search-tag">服</span>
+                        </div>
+                        <div class="blog__search-tags-row">
+                            <span class="blog__search-tag">携帯電話</span>
+                            <span class="blog__search-tag">外食</span>
+                            <span class="blog__search-tag">自然・体験</span>
+                            <span class="blog__search-tag">文化・芸術</span>
+                            <span class="blog__search-tag">おすすめスポット</span>
+                            <span class="blog__search-tag">ホテル</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTセクション -->
+        <section class="blog__contact-section" id="contact">
+            <div class="blog__contact-background">
+                <img src="img/contact-background.png" alt="" class="blog__contact-background-image">
+            </div>
+            <div class="blog__contact-container">
+                <div class="blog__contact-card">
+                    <h2 class="blog__contact-title">CONTACT</h2>
+                    <div class="blog__contact-line"></div>
+                    <p class="blog__contact-text">お問い合わせ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- フッター -->
+        <footer class="blog__footer">
+            <div class="blog__footer-container">
+                <div class="blog__footer-logo">
+                    <img src="img/logo.svg" alt="Logo" class="blog__footer-logo-image">
+                </div>
+                <div class="blog__footer-nav">
+                    <a href="#top" class="blog__footer-nav-link">TOP</a>
+                    <a href="#new" class="blog__footer-nav-link">NEW</a>
+                    <a href="#category" class="blog__footer-nav-link">CATEGORY</a>
+                    <a href="#search" class="blog__footer-nav-link">SEARCH</a>
+                    <a href="#contact" class="blog__footer-nav-link">CONTACT</a>
+                </div>
+                <p class="blog__footer-copyright">© 2025 蚕己Blog. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お家での常識 | 蚕己Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="blog blog--article">
+        <!-- 共通ヘッダーナビゲーション -->
+        <header class="blog__sub-hero">
+            <nav class="blog__nav">
+                <div class="blog__nav-wrapper">
+                    <div class="blog__nav-logo">
+                        <div class="blog__nav-logo-wrapper">
+                            <a href="index.html">
+                                <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-white">
+                                <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-black">
+                            </a>
+                        </div>
+                    </div>
+                    <ul class="blog__nav-menu">
+                        <li><a href="index.html#top" class="blog__nav-link">TOP</a></li>
+                        <li><a href="index.html#new" class="blog__nav-link">NEW</a></li>
+                        <li><a href="index.html#category" class="blog__nav-link">CATEGORY</a></li>
+                        <li><a href="#search" class="blog__nav-link">SEARCH</a></li>
+                        <li><a href="#contact" class="blog__nav-link">CONTACT</a></li>
+                    </ul>
+                    <div class="blog__nav-right">
+                        <div class="blog__nav-search">
+                            <div class="blog__nav-search-wrapper">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-white">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-black">
+                            </div>
+                        </div>
+                        <button class="blog__nav-hamburger" aria-label="メニューを開く">
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="blog__hero-background blog__hero-background--article">
+                <img src="img/article-life-main_pc.png" alt="" class="blog__hero-image blog__hero-image--article">
+                <!-- トップ画像上のテキスト -->
+                <div class="article-page__hero-overlay-text">
+                    <div class="article-page__hero-overlay-text-inner">
+                        <div class="article-page__hero-overlay-line1">LIFE</div>
+                        <div class="article-page__hero-overlay-line2">生活</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ハンバーガーメニューオーバーレイ（共通構造） -->
+            <div class="blog__nav-overlay" id="navOverlay">
+                <div class="blog__nav-overlay-content">
+                    <ul class="blog__nav-overlay-menu">
+                        <li><a href="index.html#top" class="blog__nav-overlay-link">TOP</a></li>
+                        <li><a href="index.html#new" class="blog__nav-overlay-link">NEW</a></li>
+                        <li><a href="index.html#category" class="blog__nav-overlay-link">CATEGORY</a></li>
+                        <li><a href="#search" class="blog__nav-overlay-link">SEARCH</a></li>
+                        <li><a href="#contact" class="blog__nav-overlay-link">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- 記事本文セクション -->
+        <main class="article-page">
+            <!-- パンくずリスト -->
+            <div class="article-page__breadcrumb">
+                <div class="article-page__breadcrumb-inner">
+                    <span class="article-page__breadcrumb-link">HOME</span>
+                    <span class="article-page__breadcrumb-separator">&gt;</span>
+                    <span class="article-page__breadcrumb-link">LIFE</span>
+                    <span class="article-page__breadcrumb-separator">&gt;</span>
+                    <span class="article-page__breadcrumb-current">お家での常識</span>
+                </div>
+            </div>
+
+            <section class="article-page__content-section">
+                <div class="article-page__content-container">
+                    <!-- 記事タイトル部分 -->
+                    <div class="article-page__title-header">
+                        <span class="blog__article-tag-badge">家のこと</span>
+                        <div class="article-page__title-row">
+                            <h1 class="article-page__title">お家での常識</h1>
+                            <span class="article-page__date">2025.01.01</span>
+                        </div>
+                    </div>
+                    <!-- 記事タイトル画像 -->
+                    <div class="article-page__title-image-wrapper">
+                        <img src="img/article-title.png" alt="記事タイトル画像" class="article-page__title-image">
+                    </div>
+                    <!-- リード文 -->
+                    <div class="article-page__lead-section">
+                        <p class="article-page__lead">
+                            有川ひろといえば「自衛隊シリーズ」のイメージ。有川ひろの描く自衛隊員が本当にかっこよくてほとんど恋に落ちていた。友達に二次元じゃん！とバカにされたのも懐かしい話。<br>
+                            今日は有川ひろの自衛隊じゃない話を紹介します。
+                        </p>
+                    </div>
+
+                    <!-- 目次セクション -->
+                    <div class="article-page__table-of-contents">
+                        <h2 class="article-page__toc-title">目次</h2>
+                        <div class="article-page__toc-list">
+                            <div class="article-page__toc-item">
+                                <span class="article-page__toc-number">01</span>
+                                <span class="article-page__toc-separator">|</span>
+                                <span class="article-page__toc-text">あらすじ</span>
+                            </div>
+                            <div class="article-page__toc-item">
+                                <span class="article-page__toc-number">02</span>
+                                <span class="article-page__toc-separator">|</span>
+                                <span class="article-page__toc-text">感想、ネタバレあります</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- あらすじセクション -->
+                    <div class="article-page__section">
+                        <div class="article-page__section-header">
+                            <div class="article-page__section-line"></div>
+                            <h2 class="article-page__section-title">あらすじ</h2>
+                        </div>
+                        <div class="article-page__section-content">
+                            <p class="article-page__paragraph">
+                                　元野良猫のナナは飼い主のサトルと旅に出ます。それはのっぴきならない事情でナナを飼えなくなったサトルが次のナナの飼い主を見つけるための旅でした。その旅でナナはサトルがナナを預けてもいいと思える、信頼している友達たちに会います。その中でナナはナナと出会う前のサトルのことをたくさん知るのでした。ナナは誰を次の飼い主に選ぶのか？サトルののっぴきならない事情とは？そしてこの旅の本当の目的とは？猫のナナ目線で描かれるナナとサトルの愛溢れる物語です。
+                            </p>
+                            <p class="article-page__paragraph">
+                                2018年、福士蒼汰さん主演で映画化もしています。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 感想、ネタバレありますセクション -->
+                    <div class="article-page__section">
+                        <div class="article-page__section-header">
+                            <div class="article-page__section-line"></div>
+                            <h2 class="article-page__section-title">感想、ネタバレあります</h2>
+                        </div>
+                        <div class="article-page__section-content">
+                            <p class="article-page__paragraph">
+                                　まだ名前のない野良猫とサトルは野良猫とたまに餌をくれる人という、お互いを気にしながらも依存はしない関係を築いていました。私個人としては餌とかあげるならちゃんと責任持って飼いなよって思うタイプなのですが、猫には猫で事情があるらしい。
+                            </p>
+                            <p class="article-page__paragraph">
+                                そんなある日車に撥ねられて大怪我を負った名前のない野良猫はなぜかサトルのことを思い出し、サトルに助けを求めます。もう大好きじゃんね。
+                            </p>
+                            <p class="article-page__paragraph">
+                                そんなこんなでサトルの猫になり「ナナ」と名付けられた元名前のない野良猫とサトルは５年間平和に幸せに暮らしますが、ここでサトルはナナを手放さなければならなくなり、次の飼い主を見つける旅に出ます。別にミステリー小説じゃないのでこの段階でうっすら原因はわかります。
+                            </p>
+                            <p class="article-page__paragraph">
+                                まず会いに行ったのは小学生の時の友達のコースケ。これまでのナナとのやりとりだとサトルって大人な印象だったんだけど、結構やんちゃな子だったことが判明。ちょっと天然だけど、天真爛漫でかわいいです。しかし小学校の修学旅行中にサトルの両親が交通事故で亡くなります。ヘビーです。でも全然あり得ない話ではないよね、世の中の全員がこういう小説を読んで交通事故を起こすとどういうことが起きてしまうのか、想像できるようになれば交通事故って少しか減るんじゃないかなって本当に思う。そしてサトルはこの出来事から大人にならざるを得なかったのかなと思うと胸が苦しい。まあそのほとんどはおばさんのせいだと私は思うけど、それはまた後で。そしてサトルはおばさんと暮らすことになり、引越しをすることになりコースケともお別れ、ここで当時両親と飼っていた「ハチ」という名前の猫も手放すことになります。かわいそうが過ぎる。
+                            </p>
+                            <p class="article-page__paragraph">
+                                次に会いに行ったのが中学生の時の友達のヨシミネ。急に猫のケージに腕を突っ込んで首根っこ掴んで引っ張り出す強者です。乱暴だけど悪い人じゃないんだろうなって最初から思えるのはなんでなんだろう？サトルの友達だからかな。そして2人の中学の担任がクズすぎる。悪気がないからより悪い。こういう押し付けがましい大人にはならないように気をつけようと私も思う。ヨシミネ君家の事情もなかなかヘビー。じゃあなんで子ども作った？ってヨシミネ君が一番思ってるよね、でもサトルもヨシミネも誰もグレずにいい子に育っているのはなんでなの。とりあえずいいおばあちゃんがいて良かったね。そんな2人は修学旅行先の博多で問題を起こします。理由はサトルが小倉にいる「ハチ」に会いに行きたかったから。結局先生に見つかり行けません。まあそれは学校側も責任があるからしょうがないよね、でも修学旅行で抜け出さないと「ハチ」に会いに行けない状況を作ってる保護者が完全に悪いよね。サトルがいい子だから甘えてるよね、人の子ども引き取るって決めたんだったらそういう覚悟は必要だったでしょって思う。
+                            </p>
+                            <p class="article-page__paragraph">
+                                そして最後に会いに行ったのが高校の同級生夫婦のスギとチカコ。迷子の老犬を助けたことで仲良くなります。サトルとチカコはちょっといい感じでしたが、チカコと幼馴染のスギはずっとチカコのことが好きでサトルに取られるのが嫌で、サトルを牽制します。気持ちはわかるがダサいぞスギ、そういう時はサトルを牽制するんじゃなくてチカコに好きって言うんだよ？とにかく高校生になったサトルはチカコの家の果樹園でバイトをして、「ハチ」に会いに行くことに決めます。良かったねやっと会えるね、と思ったのも束の間「ハチ」はサトルが会いに行く前に死んでしまいました。残酷が過ぎる。有川さんは鬼なのか？でも結局、ちゃんとお別れしておいでというチカコの言葉に背中を押されてサトルは小倉に行きます。いい子だねチカコちゃん。確かにここで行かないとずっと後悔が後悔として残ったままになるよね。
+                            </p>
+                            <p class="article-page__paragraph">
+                                そしてここで何と言っても1番かわいいのは「トラマル」だよね。若い甲斐犬らしいですが犬ってやっぱり忠実でちょっとアホなんだなっていう。そして人間たちは全く気がついていませんが、動物たちは声を揃えてサトルのことを「長くない匂いがする」と言います。人間は他の動物よりも頭脳や技術が発達しているけれど、その分直感とかは動物よりも鈍いのかもしれないなと思いました。
+                            </p>
+                            <p class="article-page__paragraph">
+                                結局ナナは誰のところにも行かずに、サトルと一緒におばさんのところに来ることになります。ナナはどこでも暮らしていけたと思いますが、元からサトルと離れる気はなかったのでそうなりますよね。そして私が散々ブーブー言っていたのがこのサトルの保護者である「おばさん」です。きっと自分の姉夫婦が死んでサトルを引き取った時はおばさんも若くて、自分の人生とかキャリアとかいろいろまだ諦められない所があったんだろうとは思う。そして元々不器用な人なんだとも思う。でも両親を亡くしたばかりの子に養子だったと伝えたり、両親と飼っていた猫と引き離したり、会いに行きたいという希望を忙しいからと言う理由ではねつけたり、お金に困っていたのならまだわかるけどきっと職業柄お金に困っていたとは思えないからだったらもう少ししてあげられることが、しなきゃいけないことがあったと思う。まあおばさん本人が1番そう思っていそうなのでこのくらいで許してあげるけど、それもサトルがもう長くないってなったから後悔するなんて遅過ぎる。サトルがいい子のまま育ったのはサトルの人間性と育ての両親の育て方だと思う。かといって施設に入れるのが良かったのかと言われると、んーってなるけど。サトル自身が幸せだったって死ぬ時に思えたんだから、きっとこれで良かったんだと思いたい。
+                            </p>
+                            <p class="article-page__paragraph">
+                                おばさんの悪口ばっかり言ってるけど、人間ってそうだよね。みんな誰でもいつかは死ぬってわかっているのに、それが明日だとは思わない。もちろん今日死ぬかも明日死ぬかもって思っていたら生きていけないから、ある程度鈍くなるのはしょうがないし、仕事だってしないと生きていけないからずっと大切な人の側にいることも難しいし。どんなに一生懸命生きていても、死ぬ時に後悔０っていうのはなかなか難しい。だけどどこでそれに気がつくのかって結構大事だと私は思ってて、一生気がつかない人もいると思うしそれはそれで幸せなのかもしれないけど、私は割と若い時に大切な人を亡くしているので誰でもいつか死ぬって実感として知っていて、それがわかると生き方がちょっと変わってきたりとか、人との関わり方が変わってきたりとか、何を大切にしたいかが変わったりとか。それが絶対いいっていうわけじゃないんだけど、人生が少し深くなるような気がします。だからきっとサトルの周りの人たちもこれからちょっとだけ変わっていくんだろうな、と思ったり。
+                            </p>
+                            <p class="article-page__paragraph">
+                                そしてナナは最後の最後までサトルの猫であり続けます。暖かい部屋や毎回出てくるご飯を諦めても、サトルの猫であることを選びます。北海道の冬は大変だよー。そのまま野良に戻るのかと思ったら「おばさんの側にいてくれ」っていうサトルのお願いにもちゃんと応えます。
+                            </p>
+                            <p class="article-page__paragraph">
+                                こんなにお互いに愛されていたらそれはサトルだってナナだって幸せだよね。サトルとナナの最後の場面は涙必至です。人前では読まないことをお勧めします。
+                            </p>
+                            <p class="article-page__paragraph">
+                                この本はニュージーランドで出会えた貴重な日本の本でした。 [図書館記事]
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CATEGORY LISTセクション（FigmaのFrame 572を再現） -->
+            <section class="article-page__related-section">
+                <div class="article-page__related-container">
+                    <h2 class="article-page__related-title">CATEGORY LIST</h2>
+                    <div class="article-page__related-grid">
+                        <!-- 1行目 -->
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-life-2.png" alt="LIFE" />
+                                <span class="article-page__category-label">LIFE</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">暮らし</span>
+                                    <span class="article-page__category-chip">家事</span>
+                                    <span class="article-page__category-chip">家族</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-visa-1.png" alt="VISA" />
+                                <span class="article-page__category-label">VISA</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">ワーホリ</span>
+                                    <span class="article-page__category-chip">就労ビザ</span>
+                                    <span class="article-page__category-chip">永住権</span>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- 2行目 -->
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-coffee-1.png" alt="COFFEE" />
+                                <span class="article-page__category-label">COFFEE</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">カフェ</span>
+                                    <span class="article-page__category-chip">豆選び</span>
+                                    <span class="article-page__category-chip">おうちコーヒー</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-plants-1.png" alt="PLANTS and ANIMALS" />
+                                <span class="article-page__category-label">PLANTS and ANIMALS</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">庭づくり</span>
+                                    <span class="article-page__category-chip">動物との暮らし</span>
+                                    <span class="article-page__category-chip">季節の自然</span>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- 3行目 -->
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-explore-1.png" alt="EXPLORE" />
+                                <span class="article-page__category-label">EXPLORE</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">旅のヒント</span>
+                                    <span class="article-page__category-chip">おすすめスポット</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="article-page__category-card">
+                            <div class="article-page__category-image">
+                                <img src="img/article-essay-1.png" alt="ESSAY" />
+                                <span class="article-page__category-label">ESSAY</span>
+                            </div>
+                            <div class="article-page__category-meta">
+                                <div class="article-page__category-label-chips">
+                                    <span class="article-page__category-chip">日々のこと</span>
+                                    <span class="article-page__category-chip">エッセイ</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEARCHセクション（index.htmlと共通） -->
+            <section class="blog__search-section" id="search">
+                <div class="blog__search-container">
+                    <h2 class="blog__search-title">SEARCH</h2>
+                    <div class="blog__search-content">
+                        <div class="blog__search-box-wrapper">
+                            <div class="blog__search-box">
+                                <input type="text" class="blog__search-input" placeholder="">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__search-box-icon">
+                            </div>
+                        </div>
+                        <div class="blog__search-tags">
+                            <div class="blog__search-tags-row">
+                                <span class="blog__search-tag">家事</span>
+                                <span class="blog__search-tag">家具</span>
+                                <span class="blog__search-tag">仕事探し</span>
+                                <span class="blog__search-tag">銀行口座</span>
+                                <span class="blog__search-tag">現金</span>
+                                <span class="blog__search-tag">薬局と薬</span>
+                                <span class="blog__search-tag">病院</span>
+                            </div>
+                            <div class="blog__search-tags-row">
+                                <span class="blog__search-tag">医療保険</span>
+                                <span class="blog__search-tag">スーパー</span>
+                                <span class="blog__search-tag">お酒</span>
+                                <span class="blog__search-tag">化粧品</span>
+                                <span class="blog__search-tag">災害</span>
+                                <span class="blog__search-tag">ニュージーランド英語</span>
+                                <span class="blog__search-tag">服</span>
+                            </div>
+                            <div class="blog__search-tags-row">
+                                <span class="blog__search-tag">携帯電話</span>
+                                <span class="blog__search-tag">外食</span>
+                                <span class="blog__search-tag">自然・体験</span>
+                                <span class="blog__search-tag">文化・芸術</span>
+                                <span class="blog__search-tag">おすすめスポット</span>
+                                <span class="blog__search-tag">ホテル</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACTセクション（index.htmlと共通） -->
+            <section class="blog__contact-section" id="contact">
+                <div class="blog__contact-background">
+                    <img src="img/contact-background.png" alt="" class="blog__contact-background-image">
+                </div>
+                <div class="blog__contact-container">
+                    <div class="blog__contact-card">
+                        <h2 class="blog__contact-title">CONTACT</h2>
+                        <div class="blog__contact-line"></div>
+                        <p class="blog__contact-text">お問い合わせ</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- フッター（index.htmlと共通） -->
+        <footer class="blog__footer">
+            <div class="blog__footer-container">
+                <div class="blog__footer-logo">
+                    <img src="img/logo.svg" alt="Logo" class="blog__footer-logo-image">
+                </div>
+                <div class="blog__footer-nav">
+                    <a href="index.html#top" class="blog__footer-nav-link">TOP</a>
+                    <a href="index.html#new" class="blog__footer-nav-link">NEW</a>
+                    <a href="index.html#category" class="blog__footer-nav-link">CATEGORY</a>
+                    <a href="#search" class="blog__footer-nav-link">SEARCH</a>
+                    <a href="#contact" class="blog__footer-nav-link">CONTACT</a>
+                </div>
+                <p class="blog__footer-copyright">© 2025 蚕己Blog. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT | 蚕己Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="blog blog--article">
+        <!-- 共通ヘッダーナビゲーション -->
+        <header class="blog__sub-hero">
+            <nav class="blog__nav">
+                <div class="blog__nav-wrapper">
+                    <div class="blog__nav-logo">
+                        <div class="blog__nav-logo-wrapper">
+                            <a href="index.html">
+                                <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-white">
+                                <img src="img/logo.svg" alt="Logo" class="blog__nav-logo-image blog__nav-logo-image-black">
+                            </a>
+                        </div>
+                    </div>
+                    <ul class="blog__nav-menu">
+                        <li><a href="index.html#top" class="blog__nav-link">TOP</a></li>
+                        <li><a href="index.html#new" class="blog__nav-link">NEW</a></li>
+                        <li><a href="index.html#category" class="blog__nav-link">CATEGORY</a></li>
+                        <li><a href="index.html#search" class="blog__nav-link">SEARCH</a></li>
+                        <li><a href="contact.html" class="blog__nav-link">CONTACT</a></li>
+                    </ul>
+                    <div class="blog__nav-right">
+                        <div class="blog__nav-search">
+                            <div class="blog__nav-search-wrapper">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-white">
+                                <img src="img/search-icon.svg" alt="Search" class="blog__nav-search-icon blog__nav-search-icon-black">
+                            </div>
+                        </div>
+                        <button class="blog__nav-hamburger" aria-label="メニューを開く">
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                            <span class="blog__nav-hamburger-line"></span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- CONTACT用ヒーロー背景 -->
+            <div class="blog__hero-background blog__hero-background--article">
+                <img src="img/contact-background.png" alt="" class="blog__hero-image blog__hero-image--article">
+                <div class="article-page__hero-overlay-text">
+                    <div class="article-page__hero-overlay-text-inner">
+                        <div class="article-page__hero-overlay-line1">CONTACT</div>
+                        <div class="article-page__hero-overlay-line2">問い合わせ</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ハンバーガーメニューオーバーレイ（共通構造） -->
+            <div class="blog__nav-overlay" id="navOverlay">
+                <div class="blog__nav-overlay-content">
+                    <ul class="blog__nav-overlay-menu">
+                        <li><a href="index.html#top" class="blog__nav-overlay-link">TOP</a></li>
+                        <li><a href="index.html#new" class="blog__nav-overlay-link">NEW</a></li>
+                        <li><a href="index.html#category" class="blog__nav-overlay-link">CATEGORY</a></li>
+                        <li><a href="index.html#search" class="blog__nav-overlay-link">SEARCH</a></li>
+                        <li><a href="contact.html" class="blog__nav-overlay-link">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTACT本文セクション -->
+        <main class="article-page">
+            <!-- パンくずリスト -->
+            <div class="article-page__breadcrumb">
+                <div class="article-page__breadcrumb-inner">
+                    <span class="article-page__breadcrumb-link">HOME</span>
+                    <span class="article-page__breadcrumb-separator">&gt;</span>
+                    <span class="article-page__breadcrumb-current">CONTACT</span>
+                </div>
+            </div>
+
+            <section class="article-page__content-section">
+                <div class="article-page__content-container contact-page__content-container">
+                    <!-- CONTACTフォーム -->
+                    <section class="contact-page__form-section">
+                        <form class="contact-page__form" action="#" method="post">
+                            <div class="contact-page__form-group">
+                                <div class="contact-page__label-wrapper">
+                                    <label for="contact-name" class="contact-page__label">お名前</label>
+                                    <span class="contact-page__required">必須</span>
+                                </div>
+                                <div class="contact-page__input-wrapper">
+                                    <input type="text" id="contact-name" name="name" class="contact-page__input" placeholder="山田 花子">
+                                </div>
+                            </div>
+
+                            <div class="contact-page__form-group">
+                                <div class="contact-page__label-wrapper">
+                                    <label for="contact-email" class="contact-page__label">メールアドレス</label>
+                                    <span class="contact-page__required">必須</span>
+                                </div>
+                                <div class="contact-page__input-wrapper">
+                                    <input type="email" id="contact-email" name="email" class="contact-page__input" placeholder="abcdefg.1234@gmail.com">
+                                </div>
+                            </div>
+
+                            <div class="contact-page__form-group">
+                                <div class="contact-page__label-wrapper">
+                                    <label for="contact-email-confirm" class="contact-page__label">メールアドレス（確認用）</label>
+                                    <span class="contact-page__required">必須</span>
+                                </div>
+                                <div class="contact-page__input-wrapper">
+                                    <input type="email" id="contact-email-confirm" name="email-confirm" class="contact-page__input" placeholder="abcdefg.1234@gmail.com">
+                                </div>
+                            </div>
+
+                            <div class="contact-page__form-group">
+                                <div class="contact-page__label-wrapper">
+                                    <label for="contact-message" class="contact-page__label">お問い合わせ内容</label>
+                                    <span class="contact-page__required">必須</span>
+                                </div>
+                                <div class="contact-page__input-wrapper contact-page__input-wrapper--textarea">
+                                    <textarea id="contact-message" name="message" class="contact-page__textarea" placeholder="お問い合わせ内容を入力してください。"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="contact-page__button-wrapper">
+                                <button type="submit" class="contact-page__submit-button">
+                                    入力内容を確認
+                                </button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+            </section>
+        <!-- フッター（life-article.htmlと同じ構成） -->
+        <footer class="blog__footer">
+            <div class="blog__footer-container">
+                <div class="blog__footer-logo">
+                    <img src="img/logo.svg" alt="Logo" class="blog__footer-logo-image">
+                </div>
+                <div class="blog__footer-nav">
+                    <a href="index.html#top" class="blog__footer-nav-link">TOP</a>
+                    <a href="index.html#new" class="blog__footer-nav-link">NEW</a>
+                    <a href="index.html#category" class="blog__footer-nav-link">CATEGORY</a>
+                    <a href="index.html#search" class="blog__footer-nav-link">SEARCH</a>
+                    <a href="contact.html" class="blog__footer-nav-link">CONTACT</a>
+                </div>
+                <p class="blog__footer-copyright">© 2025 蚕己Blog. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
