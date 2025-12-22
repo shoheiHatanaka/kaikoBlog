@@ -53,7 +53,7 @@ $category_names = array( 'LIFE', 'EXPLORE', 'VISA', 'COFFEE', 'PLANTS and ANIMAL
 									<?php
 									$image_index = ( $category_posts->current_post % 4 ) + 1;
 									$default_image_name = basename( kaikoblog_get_category_default_image( $cat_name, $image_index ) );
-									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'kaikoblog-card', $default_image_name );
+									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large', $default_image_name );
 									?>
 									<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="blog__article-image">
 								</a>

@@ -23,7 +23,7 @@ $new_posts = new WP_Query( array(
 						<div class="blog__new-article-image">
 							<a href="<?php the_permalink(); ?>">
 								<?php
-								$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'kaikoblog-featured', 'article-new-1.png' );
+								$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large', 'article-new-1.png' );
 								?>
 								<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="blog__new-article-image-img">
 							</a>

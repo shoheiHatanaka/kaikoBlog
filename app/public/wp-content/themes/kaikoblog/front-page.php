@@ -12,7 +12,8 @@ get_header();
 <section class="blog__about-section" id="about">
 	<div class="blog__about">
 		<?php
-		$about_image     = get_template_directory_uri() . '/assets/img/about-image.png';
+		// カスタマイザーで設定した画像を取得（未設定の場合はデフォルト画像）
+		$about_image = get_theme_mod( 'about_button_image', get_template_directory_uri() . '/assets/img/about-image.png' );
 		$introduction_page = get_page_by_path( 'introduction' );
 		$intro_url       = $introduction_page ? get_permalink( $introduction_page->ID ) : '#';
 		?>

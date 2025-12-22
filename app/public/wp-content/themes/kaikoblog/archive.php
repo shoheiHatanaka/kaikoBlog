@@ -67,7 +67,7 @@ get_header();
 								<div class="category-page__article-image-wrapper">
 									<a href="<?php the_permalink(); ?>">
 										<?php
-										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 										?>
 										<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 									</a>
@@ -266,7 +266,7 @@ get_header();
 										<div class="category-page__article-image-wrapper">
 											<a href="<?php the_permalink(); ?>">
 												<?php
-												$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+												$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 												?>
 												<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 											</a>
@@ -298,7 +298,7 @@ get_header();
 								<div class="category-page__article-image-wrapper">
 									<a href="<?php the_permalink(); ?>">
 										<?php
-										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 										?>
 										<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 									</a>

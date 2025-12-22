@@ -22,7 +22,8 @@
 			<!-- 背景画像 -->
 			<div class="blog__hero-background">
 				<?php
-				$hero_image = get_template_directory_uri() . '/assets/img/hero-background.png';
+				// カスタマイザーで設定した画像を取得（未設定の場合はデフォルト画像）
+				$hero_image = get_theme_mod( 'hero_background_image', get_template_directory_uri() . '/assets/img/hero-background.png' );
 				?>
 				<img src="<?php echo esc_url( $hero_image ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) . ' - ' . get_bloginfo( 'description' ) ); ?>" class="blog__hero-image">
 			</div>
@@ -60,7 +61,8 @@
 			
 			if ( is_page( 'introduction' ) || is_page_template( 'page-introduction.php' ) ) {
 				// INTRODUCTION 固定ページ用ヘッダー
-				$hero_image    = get_template_directory_uri() . '/assets/img/about-image.png';
+				// トップページの自己紹介ボタン画像と同じ画像を使用
+				$hero_image    = get_theme_mod( 'about_button_image', get_template_directory_uri() . '/assets/img/about-image.png' );
 				$hero_title    = 'INTRODUCTION';
 				$hero_subtitle = '自己紹介';
 			} elseif ( is_category() ) {

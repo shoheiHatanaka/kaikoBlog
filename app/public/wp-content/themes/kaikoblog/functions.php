@@ -962,4 +962,45 @@ function kaikoblog_add_lazy_loading( $attr, $attachment, $size ) {
 }
 add_filter( 'wp_get_attachment_image_attributes', 'kaikoblog_add_lazy_loading', 10, 3 );
 
+// ============================================
+// カスタマイザー設定
+// ============================================
+/**
+ * カスタマイザーの設定を追加
+ */
+function kaikoblog_customize_register( $wp_customize ) {
+	// セクションを追加
+	$wp_customize->add_section( 'kaikoblog_images', array(
+		'title'    => '画像設定',
+		'priority' => 30,
+	) );
+	
+	// トップページのFV（ファーストビュー）画像
+	$wp_customize->add_setting( 'hero_background_image', array(
+		'default'           => get_template_directory_uri() . '/assets/img/hero-background.png',
+		'sanitize_callback' => 'esc_url_raw',
+		'transport'         => 'refresh',
+	) );
+	
+	$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'hero_background_image', array(
+		'label'    => 'トップページのFV画像',
+		'section'  => 'kaikoblog_images',
+		'settings' => 'hero_background_image',
+	) ) );
+	
+	// トップページの自己紹介ボタン画像
+	$wp_customize->add_setting( 'about_button_image', array(
+		'default'           => get_template_directory_uri() . '/assets/img/about-image.png',
+		'sanitize_callback' => 'esc_url_raw',
+		'transport'         => 'refresh',
+	) );
+	
+	$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'about_button_image', array(
+		'label'    => 'トップページの自己紹介ボタン画像',
+		'section'  => 'kaikoblog_images',
+		'settings' => 'about_button_image',
+	) ) );
+}
+add_action( 'customize_register', 'kaikoblog_customize_register' );
+
 

@@ -1505,6 +1505,8 @@ input {
     letter-spacing: 0.05em;
     color: var(--color-primary);
     margin: 0 0 24px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 
 .article-page__section-content p:last-child,
@@ -1516,6 +1518,8 @@ input {
 .article-page__section-content a {
     text-decoration: underline;
     color: var(--color-primary);
+    overflow-wrap: break-word;
+    word-break: break-all;
 }
 
 .article-page__section-content a:hover {
@@ -2370,10 +2374,25 @@ body.nav-menu-open .blog__nav-search-icon-black {
     background-color: var(--color-white);
     transition: all var(--transition-base) ease;
     display: block;
+    position: relative;
 }
 
 body.nav-menu-open .blog__nav-hamburger-line {
     background-color: var(--color-primary) !important;
+}
+
+/* ハンバーガーメニューが開いた時の❌マークアニメーション */
+body.nav-menu-open .blog__nav-hamburger-line:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+
+body.nav-menu-open .blog__nav-hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+body.nav-menu-open .blog__nav-hamburger-line:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
 }
 
 /* ハンバーガーメニューオーバーレイ */
@@ -3582,6 +3601,8 @@ body.nav-menu-open .blog__nav-hamburger-line {
         line-height: 1.5em;
         letter-spacing: 0.05em;
         margin-bottom: 24px;
+        overflow-wrap: break-word;
+        word-break: break-word;
     }
 
     /* 記事内リストのスタイル（スマホサイズ） */
@@ -3923,7 +3944,7 @@ body.nav-menu-open .blog__nav-hamburger-line {
     }
 
     .category-page__filter-container {
-        padding: 0 var(--padding-mobile);
+        /* padding: 0 var(--padding-mobile); */
         gap: 0;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
