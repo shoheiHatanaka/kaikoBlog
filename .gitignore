@@ -44,6 +44,10 @@ yarn-error.log
 # SQL dumps (optional - remove if you want to track them)
 *.sql
 
+# WordPress backup files
+/app/public/wp-content/ai1wm-backups/
+*.wpress
+
 # Environment files
 .env
 .env.local
