@@ -39,7 +39,14 @@ if ( $contact_page ) {
 <section class="blog__contact-section" id="contact">
 	<div class="blog__contact-background">
 		<?php
+		// 背景画像を取得（カスタムフィールドから）
 		$contact_bg = get_template_directory_uri() . '/assets/img/contact-background.png';
+		if ( $contact_page ) {
+			$background_image_id = get_post_meta( $contact_page->ID, '_page_title_background_image', true );
+			if ( $background_image_id ) {
+				$contact_bg = wp_get_attachment_image_url( $background_image_id, 'full' );
+			}
+		}
 		?>
 		<img src="<?php echo esc_url( $contact_bg ); ?>" alt="<?php echo esc_attr( 'CONTACT - ' . get_bloginfo( 'name' ) ); ?>" class="blog__contact-background-image">
 	</div>

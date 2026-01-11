@@ -5,13 +5,15 @@
  * @package kaikoblog
  */
 
+// すべてのカテゴリーを取得
 $categories = get_categories( array(
-	'orderby' => 'name',
-	'order'   => 'ASC',
 	'hide_empty' => false,
 ) );
 
-$category_names = array( 'LIFE', 'EXPLORE', 'VISA', 'COFFEE', 'PLANTS and ANIMALS', 'ESSAY' );
+// slugでソート（昇順）
+usort( $categories, function( $a, $b ) {
+	return strcmp( $a->slug, $b->slug );
+} );
 ?>
 
 <!-- CATEGORYセクション -->
@@ -22,28 +24,26 @@ $category_names = array( 'LIFE', 'EXPLORE', 'VISA', 'COFFEE', 'PLANTS and ANIMAL
 <!-- 記事カードセクション -->
 <section class="blog__articles-section">
 	<div class="blog__articles-container">
-		<?php foreach ( $category_names as $cat_name ) : ?>
+		<?php foreach ( $categories as $category ) : ?>
 			<?php
-			$category = get_category_by_slug( strtolower( $cat_name ) );
-			if ( ! $category ) {
-				continue;
-			}
-			
+			// カテゴリーに記事があるか確認
 			$category_posts = new WP_Query( array(
 				'category_name'  => $category->slug,
 				'posts_per_page' => 4,
 				'orderby'        => 'date',
 				'order'          => 'DESC',
+				'post_status'    => 'publish',
 			) );
 			
 			if ( ! $category_posts->have_posts() ) {
+				wp_reset_postdata();
 				continue;
 			}
 			?>
 			
 			<div class="blog__category-card">
 				<div class="blog__category-card-header">
-					<h3 class="blog__category-card-title"><?php echo esc_html( $cat_name ); ?></h3>
+					<h3 class="blog__category-card-title"><?php echo esc_html( $category->name ); ?></h3>
 				</div>
 				<div class="blog__category-card-articles">
 					<?php while ( $category_posts->have_posts() ) : $category_posts->the_post(); ?>
@@ -51,9 +51,7 @@ $category_names = array( 'LIFE', 'EXPLORE', 'VISA', 'COFFEE', 'PLANTS and ANIMAL
 							<div class="blog__article-image-wrapper">
 								<a href="<?php the_permalink(); ?>">
 									<?php
-									$image_index = ( $category_posts->current_post % 4 ) + 1;
-									$default_image_name = basename( kaikoblog_get_category_default_image( $cat_name, $image_index ) );
-									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large', $default_image_name );
+									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 									?>
 									<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="blog__article-image">
 								</a>

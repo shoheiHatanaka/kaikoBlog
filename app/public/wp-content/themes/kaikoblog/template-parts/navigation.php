@@ -13,7 +13,7 @@
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>">
 					<?php
 					$custom_logo_id = get_theme_mod( 'custom_logo' );
-					$logo_svg = get_template_directory_uri() . '/assets/img/logo.svg';
+					$logo_svg = get_template_directory_uri() . '/assets/img/blog_logo.svg';
 					if ( $custom_logo_id ) {
 						$logo = wp_get_attachment_image_src( $custom_logo_id, 'full' );
 						if ( $logo ) {
@@ -40,14 +40,14 @@
 		$popular_posts_page = get_page_by_path( 'popular-posts' );
 		$popular_posts_url = $popular_posts_page ? get_permalink( $popular_posts_page->ID ) : home_url( '/popular-posts/' );
 		
-		// 最初のカテゴリーを取得（CATEGORYメニュー用）
-		$categories = get_categories( array(
-			'hide_empty' => false,
+		// カテゴリーページを取得
+		// page-category.phpテンプレートを使用しているページを検索
+		$category_page = get_pages( array(
+			'meta_key'   => '_wp_page_template',
+			'meta_value' => 'page-category.php',
 			'number'     => 1,
-			'orderby'    => 'name',
-			'order'      => 'ASC',
 		) );
-		$category_url = ! empty( $categories ) && ! is_wp_error( $categories ) ? get_category_link( $categories[0]->term_id ) : home_url( '/' );
+		$category_url = ! empty( $category_page ) ? get_permalink( $category_page[0]->ID ) : home_url( '/' );
 		
 		// CONTACT 固定ページを取得
 		$contact_page = get_page_by_path( 'contact' );

@@ -49,6 +49,7 @@ if ( $all_posts->have_posts() ) {
 		'post__in'       => $post_ids,
 		'posts_per_page' => 3,
 		'orderby'        => 'post__in',
+		'post_status'    => 'publish',
 	) );
 } else {
 	// 記事がない場合

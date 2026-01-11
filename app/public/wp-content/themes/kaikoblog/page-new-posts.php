@@ -28,7 +28,7 @@ get_header();
 	<!-- 記事一覧セクション -->
 	<section class="category-page__articles-section">
 		<div class="category-page__articles-container">
-			<h1 class="category-page__articles-title">新着記事</h1>
+			<h1 class="category-page__articles-title">NEW</h1>
 			<div class="category-page__articles-grid">
 				<?php
 				// 新着記事を9件取得
@@ -36,6 +36,7 @@ get_header();
 					'posts_per_page' => 9,
 					'orderby'        => 'date',
 					'order'          => 'DESC',
+					'post_status'    => 'publish',
 				) );
 
 				if ( $new_posts_query->have_posts() ) :

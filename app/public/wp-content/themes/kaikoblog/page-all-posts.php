@@ -40,6 +40,7 @@ get_header();
 					'paged'          => $paged,
 					'orderby'        => 'date',
 					'order'          => 'DESC',
+					'post_status'    => 'publish',
 				) );
 
 				if ( $all_posts_query->have_posts() ) :

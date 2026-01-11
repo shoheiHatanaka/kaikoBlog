@@ -9,6 +9,7 @@ $new_posts = new WP_Query( array(
 	'posts_per_page' => 3,
 	'orderby'        => 'date',
 	'order'          => 'DESC',
+	'post_status'    => 'publish',
 ) );
 ?>
 
