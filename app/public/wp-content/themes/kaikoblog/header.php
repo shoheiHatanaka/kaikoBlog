@@ -22,7 +22,8 @@
 			<!-- 背景画像 -->
 			<div class="blog__hero-background">
 				<?php
-				$hero_image = get_template_directory_uri() . '/assets/img/hero-background.png';
+				// カスタマイザーで設定した画像を取得（未設定の場合はデフォルト画像）
+				$hero_image = get_theme_mod( 'hero_background_image', get_template_directory_uri() . '/assets/img/hero-background.png' );
 				?>
 				<img src="<?php echo esc_url( $hero_image ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) . ' - ' . get_bloginfo( 'description' ) ); ?>" class="blog__hero-image">
 			</div>
@@ -60,9 +61,21 @@
 			
 			if ( is_page( 'introduction' ) || is_page_template( 'page-introduction.php' ) ) {
 				// INTRODUCTION 固定ページ用ヘッダー
-				$hero_image    = get_template_directory_uri() . '/assets/img/about-image.png';
+				// トップページの自己紹介ボタン画像と同じ画像を使用
+				$hero_image    = get_theme_mod( 'about_button_image', get_template_directory_uri() . '/assets/img/about-image.png' );
 				$hero_title    = 'INTRODUCTION';
 				$hero_subtitle = '自己紹介';
+			} elseif ( is_page_template( 'page-category.php' ) ) {
+				// カテゴリー固定ページ用ヘッダー
+				// 背景画像を取得（カスタムフィールドから）
+				$background_image_id = get_post_meta( get_the_ID(), '_page_title_background_image', true );
+				if ( $background_image_id ) {
+					$hero_image = wp_get_attachment_image_url( $background_image_id, 'full' );
+				} else {
+					$hero_image = get_template_directory_uri() . '/assets/img/article-life-main_pc.png';
+				}
+				$hero_title = 'CATEGORY';
+				$hero_subtitle = '';
 			} elseif ( is_category() ) {
 				$category = get_queried_object();
 				// カテゴリーに紐付けた画像を取得
@@ -81,9 +94,35 @@
 				$hero_title = $category->name;
 				$hero_subtitle = '';
 			} elseif ( is_page( 'contact' ) || is_page_template( 'page-contact.php' ) ) {
-				$hero_image = get_template_directory_uri() . '/assets/img/contact-background.png';
+				// 背景画像を取得（カスタムフィールドから）
+				$background_image_id = get_post_meta( get_the_ID(), '_page_title_background_image', true );
+				if ( $background_image_id ) {
+					$hero_image = wp_get_attachment_image_url( $background_image_id, 'full' );
+				} else {
+					$hero_image = get_template_directory_uri() . '/assets/img/contact-background.png';
+				}
 				$hero_title = 'CONTACT';
 				$hero_subtitle = '問い合わせ';
+			} elseif ( is_page( 'new-posts' ) || is_page_template( 'page-new-posts.php' ) ) {
+				// 背景画像を取得（カスタムフィールドから）
+				$background_image_id = get_post_meta( get_the_ID(), '_page_title_background_image', true );
+				if ( $background_image_id ) {
+					$hero_image = wp_get_attachment_image_url( $background_image_id, 'full' );
+				} else {
+					$hero_image = get_template_directory_uri() . '/assets/img/article-life-main_pc.png';
+				}
+				$hero_title = 'NEW';
+				$hero_subtitle = '';
+			} elseif ( is_page( 'popular-posts' ) || is_page_template( 'page-popular-posts.php' ) ) {
+				// 背景画像を取得（カスタムフィールドから）
+				$background_image_id = get_post_meta( get_the_ID(), '_page_title_background_image', true );
+				if ( $background_image_id ) {
+					$hero_image = wp_get_attachment_image_url( $background_image_id, 'full' );
+				} else {
+					$hero_image = get_template_directory_uri() . '/assets/img/article-life-main_pc.png';
+				}
+				$hero_title = 'POPULAR';
+				$hero_subtitle = '';
 			} elseif ( is_singular() ) {
 				// 記事のメインカテゴリー名をタイトルに使用
 				$main_category_name = kaikoblog_get_main_category();

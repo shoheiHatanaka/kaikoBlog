@@ -18,7 +18,7 @@
 							echo '<img src="' . esc_url( $logo[0] ) . '" alt="' . esc_attr( get_bloginfo( 'name' ) ) . '" class="blog__footer-logo-image">';
 						}
 					} else {
-						$logo_svg = get_template_directory_uri() . '/assets/img/logo.svg';
+						$logo_svg = get_template_directory_uri() . '/assets/img/blog_logo.svg';
 						echo '<img src="' . esc_url( $logo_svg ) . '" alt="' . esc_attr( get_bloginfo( 'name' ) ) . '" class="blog__footer-logo-image">';
 					}
 					?>

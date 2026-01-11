@@ -49,6 +49,7 @@ if ( $all_posts->have_posts() ) {
 		'post__in'       => $post_ids,
 		'posts_per_page' => 3,
 		'orderby'        => 'post__in',
+		'post_status'    => 'publish',
 	) );
 } else {
 	// 記事がない場合
@@ -71,7 +72,7 @@ if ( $all_posts->have_posts() ) {
 						<div class="blog__popular-article-image">
 							<a href="<?php the_permalink(); ?>">
 								<?php
-								$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'kaikoblog-featured', 'article-popular-' . $rank . '.png' );
+								$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large', 'article-popular-' . $rank . '.png' );
 								?>
 								<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="blog__popular-article-image-img">
 								<img src="<?php echo esc_url( $ranking_image ); ?>" alt="<?php echo esc_attr( 'Ranking ' . $rank ); ?>" class="blog__popular-ranking-image">

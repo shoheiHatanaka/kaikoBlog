@@ -7,10 +7,13 @@
 
 // 登録されているすべてのカテゴリーを取得
 $categories = get_categories( array(
-	'orderby' => 'name',
-	'order'   => 'ASC',
 	'hide_empty' => false,
 ) );
+
+// slugでソート（昇順）
+usort( $categories, function( $a, $b ) {
+	return strcmp( $a->slug, $b->slug );
+} );
 ?>
 
 <!-- CATEGORY LISTセクション -->
@@ -70,8 +73,9 @@ $categories = get_categories( array(
 								if ( ! empty( $category_image ) ) {
 									echo $category_image;
 								} else {
-									// 画像が設定されていない場合のフォールバック
-									$default_image = get_template_directory_uri() . '/assets/img/article-life-2.png';
+									// 画像が設定されていない場合のフォールバック（ランダム画像）
+									// カテゴリーIDをシードとして使用して、同じカテゴリーには常に同じ画像が表示されるようにする
+									$default_image = kaikoblog_get_random_default_image_by_seed( $category->term_id );
 									?>
 									<img src="<?php echo esc_url( $default_image ); ?>" alt="<?php echo esc_attr( $category->name ); ?>" />
 									<?php
@@ -79,8 +83,9 @@ $categories = get_categories( array(
 								?>
 							<?php else : ?>
 								<?php
-								// プラグインが有効でない場合のフォールバック
-								$default_image = get_template_directory_uri() . '/assets/img/article-life-2.png';
+								// プラグインが有効でない場合のフォールバック（ランダム画像）
+								// カテゴリーIDをシードとして使用して、同じカテゴリーには常に同じ画像が表示されるようにする
+								$default_image = kaikoblog_get_random_default_image_by_seed( $category->term_id );
 								?>
 								<img src="<?php echo esc_url( $default_image ); ?>" alt="<?php echo esc_attr( $category->name ); ?>" />
 							<?php endif; ?>

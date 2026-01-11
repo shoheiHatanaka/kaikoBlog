@@ -67,7 +67,7 @@ get_header();
 								<div class="category-page__article-image-wrapper">
 									<a href="<?php the_permalink(); ?>">
 										<?php
-										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 										?>
 										<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 									</a>
@@ -184,9 +184,12 @@ get_header();
 		$categories = get_categories( array(
 			'hide_empty' => false,
 			'number'     => 10,
-			'orderby'    => 'name',
-			'order'      => 'ASC',
 		) );
+		
+		// slugでソート（昇順）
+		usort( $categories, function( $a, $b ) {
+			return strcmp( $a->slug, $b->slug );
+		} );
 		
 		// カテゴリーが存在する場合のみ表示
 		if ( ! empty( $categories ) && ! is_wp_error( $categories ) ) :
@@ -257,6 +260,7 @@ get_header();
 								'category_name'  => $initial_category_slug,
 								'posts_per_page' => 9,
 								'paged'          => $paged,
+								'post_status'    => 'publish',
 							) );
 							
 							if ( $category_query->have_posts() ) :
@@ -266,7 +270,10 @@ get_header();
 										<div class="category-page__article-image-wrapper">
 											<a href="<?php the_permalink(); ?>">
 												<?php
-												$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+												// ランダムなデフォルト画像を取得（投稿IDをシードとして使用）
+												$default_image_url = kaikoblog_get_random_default_image( get_the_ID() );
+												$default_image_name = basename( $default_image_url );
+												$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large', $default_image_name );
 												?>
 												<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 											</a>
@@ -298,7 +305,7 @@ get_header();
 								<div class="category-page__article-image-wrapper">
 									<a href="<?php the_permalink(); ?>">
 										<?php
-										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+										$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 										?>
 										<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 									</a>
@@ -337,6 +344,7 @@ get_header();
 							'category_name'  => $initial_category_slug,
 							'posts_per_page' => 9,
 							'paged'          => $paged,
+							'post_status'    => 'publish',
 						) );
 						$total_pages = $category_query->max_num_pages;
 						wp_reset_postdata();

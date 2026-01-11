@@ -28,7 +28,7 @@ get_header();
 	<!-- 記事一覧セクション -->
 	<section class="category-page__articles-section">
 		<div class="category-page__articles-container">
-			<h1 class="category-page__articles-title">人気記事</h1>
+			<h1 class="category-page__articles-title">POPULAR</h1>
 			<div class="category-page__articles-grid">
 				<?php
 				// すべての公開済み投稿を取得
@@ -75,6 +75,7 @@ get_header();
 						'post__in'       => $post_ids,
 						'posts_per_page' => 9,
 						'orderby'        => 'post__in',
+						'post_status'    => 'publish',
 					) );
 				} else {
 					// 記事がない場合
@@ -88,7 +89,7 @@ get_header();
 							<div class="category-page__article-image-wrapper">
 								<a href="<?php the_permalink(); ?>">
 									<?php
-									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'medium' );
+									$thumbnail_url = kaikoblog_get_post_thumbnail_url( get_the_ID(), 'large' );
 									?>
 									<img src="<?php echo esc_url( $thumbnail_url ); ?>" alt="<?php the_title_attribute(); ?>" class="category-page__article-image">
 								</a>

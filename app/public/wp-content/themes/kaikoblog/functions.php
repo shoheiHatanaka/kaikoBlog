@@ -85,14 +85,14 @@ function kaikoblog_scripts() {
 	wp_enqueue_style( 'kaikoblog-fonts', 'https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&display=swap', array(), null );
 
 	// メインスタイルシート
-	wp_enqueue_style( 'kaikoblog-style', get_template_directory_uri() . '/assets/css/style.css', array( 'kaikoblog-fonts' ), '1.0.0' );
-	wp_enqueue_style( 'kaikoblog-theme-style', get_stylesheet_uri(), array( 'kaikoblog-style' ), '1.0.0' );
+	wp_enqueue_style( 'kaikoblog-style', get_template_directory_uri() . '/assets/css/style.css', array( 'kaikoblog-fonts' ), '1.0.1' );
+	wp_enqueue_style( 'kaikoblog-theme-style', get_stylesheet_uri(), array( 'kaikoblog-style' ), '1.0.1' );
 
 	// メインJavaScript
 	wp_enqueue_script( 'kaikoblog-script', get_template_directory_uri() . '/assets/js/script.js', array(), '1.0.0', true );
 
 	// カテゴリーページ用JavaScript
-	if ( is_category() || is_archive() || is_search() ) {
+	if ( is_category() || is_archive() || is_search() || is_page_template( 'page-category.php' ) ) {
 		wp_enqueue_script( 'kaikoblog-category', get_template_directory_uri() . '/assets/js/category.js', array( 'kaikoblog-script', 'jquery' ), '1.0.0', true );
 		wp_localize_script( 'kaikoblog-category', 'kaikoblogTheme', array(
 			'themeUrl' => get_template_directory_uri() . '/assets/img/',
@@ -178,10 +178,10 @@ function kaikoblog_get_tag_badge( $post_id = null ) {
  *
  * @param int    $post_id 投稿ID（省略時は現在の投稿）
  * @param string $size 画像サイズ（'medium', 'large', 'kaikoblog-featured', 'kaikoblog-card'など）
- * @param string $default_image デフォルト画像のファイル名（省略時は'article-life-1.png'）
+ * @param string $default_image デフォルト画像のファイル名（省略時は'article-life-4.png'）
  * @return string 画像URL
  */
-function kaikoblog_get_post_thumbnail_url( $post_id = null, $size = 'medium', $default_image = 'article-life-1.png' ) {
+function kaikoblog_get_post_thumbnail_url( $post_id = null, $size = 'medium', $default_image = 'article-life-4.png' ) {
 	if ( ! $post_id ) {
 		$post_id = get_the_ID();
 	}
@@ -199,18 +199,52 @@ function kaikoblog_get_post_thumbnail_url( $post_id = null, $size = 'medium', $d
 }
 
 /**
- * カテゴリー用のデフォルト画像を取得
+ * カテゴリー用のデフォルト画像を取得（ランダム）
  *
- * @param string $category_slug カテゴリースラッグ
- * @param int    $index 画像のインデックス（1-4）
+ * @param int $post_id 投稿ID（省略時は現在の投稿）
  * @return string 画像URL
  */
-function kaikoblog_get_category_default_image( $category_slug, $index = 1 ) {
-	$image_slug = strtolower( $category_slug );
-	if ( $image_slug === 'plants and animals' ) {
-		$image_slug = 'plants';
+function kaikoblog_get_random_default_image( $post_id = null ) {
+	if ( ! $post_id ) {
+		$post_id = get_the_ID();
 	}
-	return get_template_directory_uri() . '/assets/img/article-' . $image_slug . '-' . $index . '.png';
+	
+	// 利用可能な画像カテゴリー
+	$image_categories = array( 'coffee', 'explore', 'life', 'plants', 'visa' );
+	
+	// 投稿IDをシードとして使用して、同じ投稿には常に同じ画像が表示されるようにする
+	$seed = $post_id ? $post_id : rand();
+	mt_srand( $seed );
+	
+	// ランダムにカテゴリーとインデックスを選択
+	$random_category = $image_categories[ mt_rand( 0, count( $image_categories ) - 1 ) ];
+	$random_index = mt_rand( 1, 4 );
+	
+	mt_srand(); // シードをリセット
+	
+	return get_template_directory_uri() . '/assets/img/article-' . $random_category . '-' . $random_index . '.png';
+}
+
+/**
+ * シード値からランダムなデフォルト画像を取得
+ *
+ * @param int $seed シード値（カテゴリーIDなど）
+ * @return string 画像URL
+ */
+function kaikoblog_get_random_default_image_by_seed( $seed ) {
+	// 利用可能な画像カテゴリー
+	$image_categories = array( 'coffee', 'explore', 'life', 'plants', 'visa' );
+	
+	// シード値を使用して、同じシードには常に同じ画像が表示されるようにする
+	mt_srand( $seed );
+	
+	// ランダムにカテゴリーとインデックスを選択
+	$random_category = $image_categories[ mt_rand( 0, count( $image_categories ) - 1 ) ];
+	$random_index = mt_rand( 1, 4 );
+	
+	mt_srand(); // シードをリセット
+	
+	return get_template_directory_uri() . '/assets/img/article-' . $random_category . '-' . $random_index . '.png';
 }
 
 // ============================================
@@ -358,6 +392,7 @@ function kaikoblog_get_category_posts() {
 		'category_name'  => $category_slug,
 		'posts_per_page' => 9,
 		'paged'          => $page,
+		'post_status'    => 'publish',
 	) );
 	
 	$posts_data = kaikoblog_get_posts_data_array( $query );
@@ -962,4 +997,239 @@ function kaikoblog_add_lazy_loading( $attr, $attachment, $size ) {
 }
 add_filter( 'wp_get_attachment_image_attributes', 'kaikoblog_add_lazy_loading', 10, 3 );
 
+// ============================================
+// カスタマイザー設定
+// ============================================
+/**
+ * カスタマイザーの設定を追加
+ */
+function kaikoblog_customize_register( $wp_customize ) {
+	// セクションを追加
+	$wp_customize->add_section( 'kaikoblog_images', array(
+		'title'    => '画像設定',
+		'priority' => 30,
+	) );
+	
+	// トップページのFV（ファーストビュー）画像
+	$wp_customize->add_setting( 'hero_background_image', array(
+		'default'           => get_template_directory_uri() . '/assets/img/hero-background.png',
+		'sanitize_callback' => 'esc_url_raw',
+		'transport'         => 'refresh',
+	) );
+	
+	$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'hero_background_image', array(
+		'label'    => 'トップページのFV画像',
+		'section'  => 'kaikoblog_images',
+		'settings' => 'hero_background_image',
+	) ) );
+	
+	// トップページの自己紹介ボタン画像
+	$wp_customize->add_setting( 'about_button_image', array(
+		'default'           => get_template_directory_uri() . '/assets/img/about-image.png',
+		'sanitize_callback' => 'esc_url_raw',
+		'transport'         => 'refresh',
+	) );
+	
+	$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'about_button_image', array(
+		'label'    => 'トップページの自己紹介ボタン画像',
+		'section'  => 'kaikoblog_images',
+		'settings' => 'about_button_image',
+	) ) );
+}
+add_action( 'customize_register', 'kaikoblog_customize_register' );
 
+// ============================================
+// ページタイトル背景画像のメタボックス
+// ============================================
+/**
+ * ページタイトル背景画像のメタボックスを追加
+ */
+function kaikoblog_add_page_title_background_meta_box() {
+	add_meta_box(
+		'page_title_background_image',
+		'タイトル背景画像',
+		'kaikoblog_page_title_background_image_callback',
+		'page',
+		'side',
+		'default'
+	);
+}
+add_action( 'add_meta_boxes', 'kaikoblog_add_page_title_background_meta_box' );
+
+/**
+ * 管理画面でメディアライブラリのスクリプトを読み込む
+ */
+function kaikoblog_enqueue_media_scripts( $hook ) {
+	if ( 'post.php' === $hook || 'post-new.php' === $hook ) {
+		wp_enqueue_media();
+	}
+}
+add_action( 'admin_enqueue_scripts', 'kaikoblog_enqueue_media_scripts' );
+
+/**
+ * メタボックスのコールバック関数
+ */
+function kaikoblog_page_title_background_image_callback( $post ) {
+	wp_nonce_field( 'kaikoblog_save_page_title_background_image', 'kaikoblog_page_title_background_image_nonce' );
+	
+	$image_id = get_post_meta( $post->ID, '_page_title_background_image', true );
+	$image_url = '';
+	if ( $image_id ) {
+		$image_url = wp_get_attachment_image_url( $image_id, 'medium' );
+	}
+	?>
+	<div class="kaikoblog-page-title-background-image-wrapper">
+		<div class="kaikoblog-page-title-background-image-preview" style="margin-bottom: 10px;">
+			<?php if ( $image_url ) : ?>
+				<img src="<?php echo esc_url( $image_url ); ?>" style="max-width: 100%; height: auto; display: block;" />
+			<?php endif; ?>
+		</div>
+		<input type="hidden" id="kaikoblog_page_title_background_image_id" name="kaikoblog_page_title_background_image_id" value="<?php echo esc_attr( $image_id ); ?>" />
+		<button type="button" class="button kaikoblog-select-background-image" style="width: 100%; margin-bottom: 5px;">
+			<?php echo $image_id ? '画像を変更' : '画像を選択'; ?>
+		</button>
+		<?php if ( $image_id ) : ?>
+			<button type="button" class="button kaikoblog-remove-background-image" style="width: 100%;">
+				画像を削除
+			</button>
+		<?php endif; ?>
+	</div>
+	<script>
+	jQuery(document).ready(function($) {
+		var frame;
+		
+		// 画像選択ボタン
+		$('.kaikoblog-select-background-image').on('click', function(e) {
+			e.preventDefault();
+			
+			if (frame) {
+				frame.open();
+				return;
+			}
+			
+			frame = wp.media({
+				title: 'タイトル背景画像を選択',
+				button: {
+					text: '選択'
+				},
+				multiple: false,
+				library: {
+					type: 'image'
+				}
+			});
+			
+			frame.on('select', function() {
+				var attachment = frame.state().get('selection').first().toJSON();
+				$('#kaikoblog_page_title_background_image_id').val(attachment.id);
+				$('.kaikoblog-page-title-background-image-preview').html('<img src="' + attachment.url + '" style="max-width: 100%; height: auto; display: block;" />');
+				$('.kaikoblog-select-background-image').text('画像を変更');
+				if (!$('.kaikoblog-remove-background-image').length) {
+					$('.kaikoblog-select-background-image').after('<button type="button" class="button kaikoblog-remove-background-image" style="width: 100%; margin-top: 5px;">画像を削除</button>');
+				}
+			});
+			
+			frame.open();
+		});
+		
+		// 画像削除ボタン
+		$(document).on('click', '.kaikoblog-remove-background-image', function(e) {
+			e.preventDefault();
+			$('#kaikoblog_page_title_background_image_id').val('');
+			$('.kaikoblog-page-title-background-image-preview').html('');
+			$('.kaikoblog-select-background-image').text('画像を選択');
+			$(this).remove();
+		});
+	});
+	</script>
+	<?php
+}
+
+/**
+ * メタボックスの保存処理
+ */
+function kaikoblog_save_page_title_background_image( $post_id ) {
+	// Nonceチェック
+	if ( ! isset( $_POST['kaikoblog_page_title_background_image_nonce'] ) ) {
+		return;
+	}
+	
+	if ( ! wp_verify_nonce( $_POST['kaikoblog_page_title_background_image_nonce'], 'kaikoblog_save_page_title_background_image' ) ) {
+		return;
+	}
+	
+	// 自動保存の場合はスキップ
+	if ( defined( 'DOING_AUTOSAVE' ) && DOING_AUTOSAVE ) {
+		return;
+	}
+	
+	// 権限チェック
+	if ( ! current_user_can( 'edit_page', $post_id ) ) {
+		return;
+	}
+	
+	// 画像IDを保存
+	if ( isset( $_POST['kaikoblog_page_title_background_image_id'] ) ) {
+		$image_id = sanitize_text_field( $_POST['kaikoblog_page_title_background_image_id'] );
+		update_post_meta( $post_id, '_page_title_background_image', $image_id );
+	} else {
+		delete_post_meta( $post_id, '_page_title_background_image' );
+	}
+}
+add_action( 'save_post', 'kaikoblog_save_page_title_background_image' );
+
+
+/* リンクをカード形式で表示するための関数 */
+function show_Linkcard($atts) {
+	extract(shortcode_atts(array(
+	  'url'=>"",
+	  'title'=>"",
+	  'excerpt'=>""
+	),$atts));
+  
+	// URLが空の場合は何も表示しない
+	if(empty($url)){
+		return '';
+	}
+  
+	//OGP情報を取得
+	require_once 'OpenGraph.php';
+	$graph = OpenGraph::fetch($url);
+  
+	// OGP情報の取得に失敗した場合のデフォルト値を設定
+	if($graph === false || !is_object($graph)){
+		$Link_title = !empty($title) ? $title : $url;
+		$src = '';
+		$Link_description = !empty($excerpt) ? $excerpt : '';
+	} else {
+		//OGPタグからタイトルを取得
+		$Link_title = !empty($graph->title) ? $graph->title : (!empty($title) ? $title : $url);
+		$src = !empty($graph->image) ? $graph->image : '';
+  
+		//OGPタグからdescriptionを取得
+		$Link_description = !empty($graph->description) ? wp_trim_words($graph->description, 60, '…') : '';
+		if(!empty($excerpt)){
+			$Link_description = $excerpt;//値を取得できない時場合は直にexcerpt=""を入力
+		}
+	}
+  
+	// 画像がある場合のみimgタグを生成
+	$xLink_img = !empty($src) ? '<img src="'. esc_url($src) .'" alt="'. esc_attr($Link_title) .'" />' : '';
+  
+	//HTML出力
+	$sc_Linkcard = '
+	<div class="blogcard ex">
+	<a href="'. esc_url($url) .'" target="_blank" rel="noopener noreferrer">
+	 '. (!empty($xLink_img) ? '<div class="blogcard_thumbnail">'. $xLink_img .'</div>' : '') .'
+	 <div class="blogcard_content">
+	  <div class="blogcard_title">'. esc_html($Link_title) .'</div>
+	  '. (!empty($Link_description) ? '<div class="blogcard_excerpt">'. esc_html($Link_description) .'</div>' : '') .'
+	  <div class="blogcard_link">'. esc_html($url) .'</div>
+	 </div>
+	 <div class="clear"></div>
+	</a>
+	</div>';
+  
+	return $sc_Linkcard;
+  }
+  //関数利用時のフォーマット
+  add_shortcode("sc_Linkcard", "show_Linkcard");

@@ -1,0 +1,2607 @@
+# Copyright (C) 2013 WordPress
+# This file is distributed under the same license as the WordPress package.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Pz-LinkCard\n"
+"Report-Msgid-Bugs-To: http://wppolyglots.wordpress.com\n"
+"POT-Creation-Date: 2025-09-07 09:07+0900\n"
+"PO-Revision-Date: 2023-12-24 19:31+0900\n"
+"Last-Translator: \n"
+"Language-Team: poporon\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../lib/pz-linkcard-cacheman-edit.php:4
+msgid "&#x1f4dd;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:4
+msgid "Cache Editor"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:9
+#: ../lib/pz-linkcard-cacheman-edit.php:167
+msgid "Update"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:11
+#: ../lib/pz-linkcard-cacheman-edit.php:169
+msgid "Cancel"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:15
+#: ../lib/pz-linkcard-cacheman-list.php:229
+msgid "ID"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:19
+#: ../lib/pz-linkcard-cacheman-list.php:235
+#: ../lib/pz-linkcard-settings-letter.php:24
+#: ../lib/pz-linkcard-settings-multisite.php:62 ../pz-linkcard.php:584
+msgid "URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:23
+msgid "Redirect URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:27
+msgid "URL Key"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:31
+msgid "Scheme"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:35
+#: ../lib/pz-linkcard-settings-multisite.php:61
+msgid "Site Name"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:39
+#: ../lib/pz-linkcard-cacheman-list.php:259
+#: ../lib/pz-linkcard-settings-multisite.php:63
+msgid "Domain"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:47
+msgid "Registration Title"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:51
+#: ../lib/pz-linkcard-cacheman-list.php:241
+#: ../lib/pz-linkcard-settings-letter.php:22
+msgid "Title"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:55
+msgid "Modify Title"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:59
+msgid "Registration Excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:63
+#: ../lib/pz-linkcard-cacheman-list.php:247
+#: ../lib/pz-linkcard-settings-letter.php:23
+msgid "Excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:67
+msgid "Modify Excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:71
+msgid "Character Set"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:72
+msgid "->"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:75
+msgid "Thumbnail URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:79
+msgid "Favicon URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:83
+msgid "Result Code"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:90
+msgid "No Failure"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:92
+msgid "The result code is inaccessible but can actually be accessed."
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:96
+#: ../lib/pz-linkcard-cacheman-list.php:321
+#: ../lib/pz-linkcard-settings-admin.php:128
+#: ../lib/pz-linkcard-settings-error.php:10
+msgid "Post ID"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:107
+msgid "SNS"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:109
+#: ../lib/pz-linkcard-cacheman-list.php:265
+msgid "Tw"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:110
+#: ../lib/pz-linkcard-cacheman-list.php:273
+msgid "fb"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:111
+#: ../lib/pz-linkcard-cacheman-list.php:281
+msgid "B!"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:112
+#: ../lib/pz-linkcard-cacheman-list.php:289
+msgid "Po"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:116
+msgid "Last SNS Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:120
+msgid "Next SNS Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:124
+msgid "Registration Character Set"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:128
+#: ../lib/pz-linkcard-cacheman-edit.php:132
+msgid "Registration Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:136
+msgid "Registration Result Code"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:143
+msgid "Last Alive Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:147
+msgid "Next Alive Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:151
+msgid "Result Code of Alive Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-edit.php:158
+#: ../lib/pz-linkcard-cacheman-edit.php:162
+msgid "Update Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:148
+#: ../lib/pz-linkcard-cacheman-list.php:506
+#, php-format
+msgid "%s item"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:148
+#: ../lib/pz-linkcard-cacheman-list.php:506
+#, php-format
+msgid "%s items"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:149
+msgid "&laquo;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:150
+msgid "&lsaquo;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:153
+msgid "&rsaquo;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:154
+msgid "&raquo;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:161
+msgid "All"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:162
+msgid "Internal"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:163
+msgid "External"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:164
+msgid "Modify"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:165
+msgid "Unlink"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:177
+msgid "Text search by title and excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:179
+msgid "&#x1f50d;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:181
+msgid "Search"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:189
+msgid "Bulk Actions"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:190 ../lib/pz-linkcard-cacheman.php:215
+msgid "Renew Cache"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:191 ../lib/pz-linkcard-cacheman.php:237
+msgid "Renew Thumbnail Image"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:192 ../lib/pz-linkcard-cacheman.php:258
+msgid "Renew SNS Count"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:193
+msgid "Renew Post ID"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:194
+msgid "Check Status"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:195
+msgid "Delete from Cache"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:197
+msgid "Apply"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:203
+msgid "All Domain"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:214
+msgid "Refine Search"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:225
+msgid "&#x1f53c;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:226
+msgid "&#x1f53d;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:253
+msgid "Charset"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:297
+msgid "Regist<br>Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:303
+msgid "Update<br>Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:309
+msgid "SNS<br>Check<br>Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:315
+msgid "Alive<br>Check<br>Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:327
+msgid "Result<br>code"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:335
+msgid "(Last)"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:371
+msgid "&#x26a0;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:373
+msgid "The latest HTTP code is in error, but ignore it."
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:375
+msgid "&#x26d4;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:377
+msgid ""
+"The latest HTTP code is in error. You can change it to ignore the error from "
+"the edit screen."
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:462
+msgid "Ignore"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:474
+msgid "Edit"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:475
+#: ../lib/pz-linkcard-cacheman-list.php:476
+#: ../lib/pz-linkcard-settings-admin.php:47
+#: ../lib/pz-linkcard-settings-admin.php:98
+#: ../lib/pz-linkcard-settings-initialize.php:9
+msgid "Are you sure?"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:475
+msgid "Renew"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:476
+msgid "Delete"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:506
+msgid "&#x1f4c4;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:506
+#: ../lib/pz-linkcard-settings-advanced.php:111
+msgid "File Menu"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:506
+msgid "Import From Local File"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman-list.php:506
+msgid "Export To Local File"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:95
+#: ../lib/pz-linkcard-settings-advanced.php:131
+#: ../lib/pz-linkcard-settings.php:164
+msgid "Debug Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:96 ../lib/pz-linkcard-settings.php:166
+msgid "Develop Environment"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:97 ../lib/pz-linkcard-settings.php:167
+msgid "Product Environment"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:103 ../lib/pz-linkcard-settings.php:175
+msgid "&#x2699;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:104 ../pz-linkcard.php:2683
+msgid "Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:105 ../lib/pz-linkcard-settings.php:173
+msgid "&#x1f5c3;&#xfe0f;"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:106 ../pz-linkcard.php:2553
+#: ../pz-linkcard.php:2674
+msgid "Pz-LinkCard Manager"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:108 ../lib/pz-linkcard-settings.php:178
+#: ../lib/pz-linkcard-settings.php:329
+msgid "Help"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:153 ../lib/pz-linkcard-settings.php:206
+msgid "Invalid URL parameter in "
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:153 ../lib/pz-linkcard-settings-basic.php:51
+#: ../lib/pz-linkcard-settings.php:206
+msgid "*"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:153 ../lib/pz-linkcard-settings.php:206
+msgid ""
+"You can cancel this message from <a href=\"./options-general.php?page=pz-"
+"linkcard-settings\">the setting screen</a>."
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:183 ../lib/pz-linkcard-cacheman.php:202
+#: ../lib/pz-linkcard-cacheman.php:222 ../lib/pz-linkcard-cacheman.php:244
+#: ../lib/pz-linkcard-cacheman.php:265 ../lib/pz-linkcard-cacheman.php:287
+#: ../lib/pz-linkcard-cacheman.php:323
+msgid "Not selected"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195
+msgid "Update Cache"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195 ../lib/pz-linkcard-cacheman.php:215
+#: ../lib/pz-linkcard-cacheman.php:237 ../lib/pz-linkcard-cacheman.php:258
+#: ../lib/pz-linkcard-cacheman.php:280 ../lib/pz-linkcard-cacheman.php:316
+#: ../lib/pz-linkcard-cacheman.php:334
+msgid "..."
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195 ../lib/pz-linkcard-cacheman.php:215
+#: ../lib/pz-linkcard-cacheman.php:237 ../lib/pz-linkcard-cacheman.php:258
+#: ../lib/pz-linkcard-cacheman.php:280 ../lib/pz-linkcard-cacheman.php:316
+#: ../lib/pz-linkcard-cacheman.php:334 ../lib/pz-linkcard-file-import.php:9
+#: ../lib/pz-linkcard-file-import.php:52 ../lib/pz-linkcard-file-import.php:59
+#: ../lib/pz-linkcard-file-import.php:98 ../lib/pz-linkcard-file-import.php:100
+#: ../lib/pz-linkcard-settings-basic.php:73
+#: ../lib/pz-linkcard-settings-etc.php:8 ../lib/pz-linkcard-settings-etc.php:42
+#: ../lib/pz-linkcard-settings-etc.php:51 ../pz-linkcard.php:1829
+#: ../pz-linkcard.php:1846
+msgid "("
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195 ../lib/pz-linkcard-cacheman.php:215
+#: ../lib/pz-linkcard-cacheman.php:237 ../lib/pz-linkcard-cacheman.php:258
+#: ../lib/pz-linkcard-cacheman.php:280 ../lib/pz-linkcard-cacheman.php:316
+#: ../lib/pz-linkcard-cacheman.php:334 ../lib/pz-linkcard-file-import.php:98
+msgid "Success:"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195 ../lib/pz-linkcard-cacheman.php:215
+#: ../lib/pz-linkcard-cacheman.php:237 ../lib/pz-linkcard-cacheman.php:258
+#: ../lib/pz-linkcard-cacheman.php:280 ../lib/pz-linkcard-cacheman.php:316
+#: ../lib/pz-linkcard-cacheman.php:334 ../lib/pz-linkcard-file-import.php:98
+#: ../lib/pz-linkcard-file-import.php:100
+msgid "Skip:"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:195 ../lib/pz-linkcard-cacheman.php:215
+#: ../lib/pz-linkcard-cacheman.php:237 ../lib/pz-linkcard-cacheman.php:258
+#: ../lib/pz-linkcard-cacheman.php:280 ../lib/pz-linkcard-cacheman.php:316
+#: ../lib/pz-linkcard-cacheman.php:334 ../lib/pz-linkcard-file-import.php:9
+#: ../lib/pz-linkcard-file-import.php:52 ../lib/pz-linkcard-file-import.php:59
+#: ../lib/pz-linkcard-file-import.php:98 ../lib/pz-linkcard-file-import.php:100
+#: ../lib/pz-linkcard-settings-basic.php:73
+#: ../lib/pz-linkcard-settings-etc.php:8 ../lib/pz-linkcard-settings-etc.php:42
+#: ../lib/pz-linkcard-settings-etc.php:51 ../pz-linkcard.php:1829
+#: ../pz-linkcard.php:1846
+msgid ")"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:280
+msgid "Renew Post Id"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:316
+msgid "Alive check"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:334
+msgid "Delete Cache"
+msgstr ""
+
+#: ../lib/pz-linkcard-cacheman.php:349
+msgid "Undefined process chosen."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-export.php:60
+msgid "Download Export File"
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import-menu.php:8
+msgid "Upload Import File"
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import-menu.php:9
+msgid "Clear all cache"
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:9 ../lib/pz-linkcard-file-import.php:52
+#: ../lib/pz-linkcard-file-import.php:59
+msgid "DB Access Error."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:27
+msgid "Import File Not Found."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:34
+msgid "Import File Open Error."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:40
+msgid "Import File Read Error."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:98
+msgid "Import Successful."
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:98 ../lib/pz-linkcard-file-import.php:100
+msgid "Read:"
+msgstr ""
+
+#: ../lib/pz-linkcard-file-import.php:100
+msgid "Import Failure."
+msgstr ""
+
+#: ../lib/pz-linkcard-modal.php:4
+msgid "×"
+msgstr ""
+
+#: ../lib/pz-linkcard-modal.php:8
+msgid "Input URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-modal.php:11
+msgid "Insert"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:38
+msgid "Sec."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:47
+msgid "Run Now"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:57
+msgid "Do not use normally as it can be set to incapacitate."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:60
+msgid "Information"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:63
+msgid "WordPress Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:67
+msgid "PHP Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:71
+msgid "DBMS Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:75
+#: ../lib/pz-linkcard-settings-multisite.php:38
+msgid "Table Name"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:79
+msgid "Plugin Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:85
+msgid "Plugin DB Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:93
+msgid "for Debug"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:96
+msgid "Reboot This Plugin"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:98
+#: ../lib/pz-linkcard-settings-admin.php:165
+#: ../lib/pz-linkcard-settings-initialize.php:9
+msgid "Run"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:99
+msgid "Perform initial setup."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:99
+msgid "\"Settings\" will not be initialized."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:103
+msgid "DB Update Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:108
+msgid "Forced access to links even if they are recorded in DB."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:115
+#: ../lib/pz-linkcard-settings-error.php:4
+msgid "Error Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:118
+msgid "Error Conditions"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:123
+msgid "Check to enable error conditions."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:132
+#: ../lib/pz-linkcard-settings-error.php:16
+msgid "Post URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:136
+#: ../lib/pz-linkcard-settings-error.php:22
+msgid "Occurrence Time"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:146
+#: ../lib/pz-linkcard-settings-admin.php:148
+msgid "Execution Result"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:155
+msgid "WP-Cron Information"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:159
+msgid "View all schedules."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:166
+msgid "Hook"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:167
+msgid "Next Time"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:167
+msgid "▼"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-admin.php:168
+msgid "Schedule"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:5
+msgid "Senior Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:11
+msgid "As it"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:12
+msgid "When only domain name, remove"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:13
+msgid "Always remove"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:15
+msgid "Trailing Slash"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:19
+msgid "Class ID to be Added (for PC)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:23
+msgid "Class ID to be Added (for Mobile)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:27
+msgid "Filter Priority"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:30
+msgid "(Null or 0-9999)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:31
+msgid ""
+"Setting a larger value may improve when the insert button does not appear in "
+"the editor."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:36
+msgid "Compress"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:41
+msgid "Compress CSS and JavaScript to improve access speed."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:46
+msgid "Text Selection"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:51
+msgid "Prohibit the selection of text in the Link-Card."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:56
+msgid "Date Format (Manager)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:61
+msgid "Input Inhibit Time"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:66
+msgid ""
+"After pressing a button, the screen goes dark to prevent accidental input."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:73
+msgid "Not Recommended Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:76
+msgid "Google AMP determination"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:82
+msgid ""
+"Simplified display if the URL ends with \"/amp\", \"/amp/\", or \"/?amp=1\"."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:82
+#: ../lib/pz-linkcard-settings-advanced.php:91
+#: ../lib/pz-linkcard-settings-advanced.php:101
+#: ../lib/pz-linkcard-settings-advanced.php:136
+#: ../lib/pz-linkcard-settings-advanced.php:146
+#: ../lib/pz-linkcard-settings-advanced.php:156
+#: ../lib/pz-linkcard-settings-check.php:12
+msgid "(Deprecation)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:88
+msgid "Use Blockquote Tag"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:91
+msgid "Without using DIV tag, and use BLOCKQUOTE tag."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:96
+msgid "Hide URL Error"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:101
+msgid "Do not display an error on the admin page."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:108
+msgid "Extension Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:116
+msgid "Display the file menu on the card management screen."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:121
+msgid "Initialize Tab"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:126
+msgid "Display the initialize tab on the settings screen."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:136
+msgid "Displays normally hidden items to find and fix defects."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:141
+#: ../lib/pz-linkcard-settings.php:165
+msgid "Survey Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:146
+msgid "Collect logs. May slow down operation."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:151
+msgid "Administrator Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:156
+msgid ""
+"Display information that is not normally needed or open special settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:161
+msgid "MultiSite Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:166
+msgid "Displays a menu for Multi-Site"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:171
+msgid "Develop Mode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-advanced.php:176
+msgid "Currently working in a development environment."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:18
+msgid "Basic Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:23
+#: ../lib/pz-linkcard-settings-card.php:351
+#: ../lib/pz-linkcard-settings-card.php:410
+#: ../lib/pz-linkcard-settings-display.php:11
+#: ../lib/pz-linkcard-settings-display.php:65
+#: ../lib/pz-linkcard-settings-display.php:76
+#: ../lib/pz-linkcard-settings-display.php:103
+#: ../lib/pz-linkcard-settings-display.php:117
+#: ../lib/pz-linkcard-settings-position.php:63
+#: ../lib/pz-linkcard-settings-position.php:98
+#: ../lib/pz-linkcard-settings.php:28 ../lib/pz-linkcard-settings.php:44
+#: ../lib/pz-linkcard-settings.php:57
+msgid "None"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:24
+msgid "Pz-LkC Default"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:25
+msgid "Normal"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:26
+msgid "Compact"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:27
+msgid "Simple"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:28
+msgid "Headline"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:29
+msgid "Cellophane tape \"center\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:30
+msgid "Cellophane tape \"Top corner\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:31
+msgid "Cellophane tape \"long\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:32
+msgid "Cellophane tape \"digonal\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:33
+msgid "Cellophane tape and curling"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:34
+msgid "Curling paper"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:35
+msgid "Stitch blue & red"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:36
+msgid "Stitch green & yellow"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:37
+msgid "Square"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:38
+msgid "Enclose"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:39
+msgid "Reflection"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:40
+msgid "Infomation orange"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:41
+msgid "Neutral bluegreen"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:42
+msgid "Enlightened green"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:43
+msgid "Resistance blue"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:44
+msgid "Windows XP"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:45
+msgid "Windows 95"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:46
+msgid "Slanting"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:47
+msgid "3D Rotate"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:48
+msgid "Pushpin"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:50
+msgid "Easy Format"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:51
+msgid "It applies over other formatting settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:55
+msgid "Saved Datetime"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:64
+msgid "Changelog"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:70
+msgid "Related Information"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:73
+msgid "How to"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:73
+msgid "Japanese Only"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:80
+msgid "Author's Site"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:81
+msgid "Popozure."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:81
+msgid "Poporon's PC Daily Diary"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:84
+msgid "When in Trouble"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:85
+msgid "X Account"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:89
+msgid "Donation"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-basic.php:90
+msgid "Wishlist"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:4
+msgid "External Link Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:5
+msgid "Internal Link Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:6
+msgid "Same Page Link Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:23 ../lib/pz-linkcard-settings.php:419
+msgid "Basic"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:31
+msgid "Open New Window/Tab"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:67
+msgid "Border Color"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:74
+#: ../lib/pz-linkcard-settings-letter.php:10
+msgid "Background Color"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:82
+msgid "Background Image"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:92
+#: ../lib/pz-linkcard-settings-card.php:172
+#: ../lib/pz-linkcard-settings-card.php:190
+#: ../lib/pz-linkcard-settings-card.php:238
+#: ../lib/pz-linkcard-settings-card.php:388
+#: ../lib/pz-linkcard-settings-card.php:469
+msgid "It is common with setting Internal-link"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:116
+msgid "Article Content"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:121
+msgid "Get Contents"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:131
+msgid "Always extract from the latest articles"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:132
+msgid "Always use the most recent article content. Prioritize \"Excerpt\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:133
+msgid "Always use the most recent article content. Prioritize \"Custom-Field\""
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:134
+msgid "Always display the contents registered in card management"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:164
+msgid "Custom Field (Title)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:182
+msgid "Custom Field (Excerpt)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:201
+#: ../lib/pz-linkcard-settings-card.php:202
+#: ../lib/pz-linkcard-settings-card.php:226
+#: ../lib/pz-linkcard-settings-card.php:227
+#: ../lib/pz-linkcard-settings-card.php:237
+msgid "Reserved"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:216
+msgid "Get Redirect"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:217
+msgid "When the `Post ID` can not be acquired, it is acquired again."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:250
+msgid "Heading"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:255
+#: ../lib/pz-linkcard-settings-card.php:289
+#: ../lib/pz-linkcard-settings-card.php:318
+msgid "Text"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:256
+msgid "When a string is entered, it is overlaid on the top border."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:261
+#: ../lib/pz-linkcard-settings-card.php:324
+msgid "External site"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:262
+#: ../lib/pz-linkcard-settings-card.php:325
+msgid "This site"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:263
+#: ../lib/pz-linkcard-settings-card.php:326
+msgid "This page"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:264
+msgid "Reference"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:284
+msgid "More"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:290
+msgid ""
+"When a string is entered, it is overlaid on the lower right corner of the "
+"article content."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:295
+msgid "More..."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:296
+msgid "Read more"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:297
+msgid "Go read the article"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:313
+#: ../lib/pz-linkcard-settings-letter.php:28
+#: ../lib/pz-linkcard-settings-position.php:57
+msgid "Site Information"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:319
+msgid "Enter a string to display after the site name."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:341
+msgid "How to get Site-Icon"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:352
+#: ../lib/pz-linkcard-settings-card.php:411
+msgid "Direct"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:353
+#: ../lib/pz-linkcard-settings-card.php:412
+msgid "Direct > Use WebAPI"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:354
+#: ../lib/pz-linkcard-settings-card.php:413
+msgid "Use WebAPI"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:377
+msgid "Alternative text"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:396
+#: ../lib/pz-linkcard-settings-card.php:400
+#: ../lib/pz-linkcard-settings-display.php:90
+#: ../lib/pz-linkcard-settings-position.php:87
+msgid "Thumbnail"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:429
+msgid "Thumbnail Size"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:439
+msgid "Thumbnail (150px)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:440
+msgid "Medium (300px)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:441
+msgid "Large (1024px)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:442
+msgid "Original Size"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-card.php:458
+msgid "Thubnail Alt Text"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:4
+msgid "Link Check Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:7
+msgid "Set No-Follow"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:12
+msgid "In the case of an external site, it puts the \"nofollow\"."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:17
+msgid "Set No-Opener"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:22
+msgid "In the case of an external site, it puts the \"noopener\"."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:22
+msgid "(Recommend)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:27
+msgid "Set Referer"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:32
+msgid "Notify the article URL to the link destination."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:37
+msgid "Relative URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:42
+msgid "For relative-specified URLs, complement the site URL."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:47
+msgid "Do Not Link at Error"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:52
+msgid "When access status is \"403\", \"404\", \"410\", unlink."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:57
+msgid "Disable SSL Verification"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:62
+msgid "Try setting if the contents of the SSL site can not be acquired."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:67
+msgid "Follow Location"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:72
+msgid "Track when the link destination is redirected."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:77
+msgid "Use User-Agent"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:82
+msgid "Notify using Pz-LinkCard to the link destination."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:88
+msgid "Broken Link Checker"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:93
+msgid "Alive confirmation of the link destination."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:98
+msgid "Broken Link Count"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-check.php:103
+msgid "The number of broken links is displayed next to the submenu."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:4
+msgid "Display Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:8
+msgid "Link Card"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:10
+msgid "Position to display URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:12
+#: ../lib/pz-linkcard-settings-display.php:118
+msgid "Under Title"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:13
+#: ../lib/pz-linkcard-settings-display.php:119
+msgid "Bihind Site-Info"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:18
+msgid "For internal links, display date instead of URL."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:19
+msgid "Off"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:20
+msgid "Post date"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:21
+msgid "Update date"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:22
+msgid "Post date and Update date"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:27
+msgid "Separator Line"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:32
+msgid "Show Contents Frame"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:37
+msgid "Show Excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:42
+msgid "Shadow-inset"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:47
+msgid "Shadow"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:52
+#: ../lib/pz-linkcard-settings-display.php:102
+msgid "Round a square"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:57
+msgid "Style"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:58
+#: ../lib/pz-linkcard-settings-position.php:108
+#: ../lib/pz-linkcard-settings-position.php:128
+msgid "Width"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:64
+msgid "More button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:66
+msgid "Text only"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:67
+msgid "Simple button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:68
+msgid "Button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:69
+msgid "Push Button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:75
+msgid "When the mouse is on"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:77
+msgid "Lighten"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:78
+msgid "Hover (Light)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:79
+msgid "Hover (Dark)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:80
+msgid "Retract (for Shadow)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:81
+msgid "Radius"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:86
+msgid ""
+"When unnecessary frame is displayed on the image, you can improve it by case"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:92
+msgid "Show Thumbnail Border"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:97
+msgid "Show Thumbnail Shadow"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:104
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:29
+msgid "2px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:105
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:13
+#: ../lib/pz-linkcard-settings.php:30
+msgid "4px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:106
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:31
+msgid "6px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:107
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:14
+#: ../lib/pz-linkcard-settings.php:32
+msgid "8px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:108
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:15
+#: ../lib/pz-linkcard-settings.php:33
+msgid "12px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:109
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:16
+#: ../lib/pz-linkcard-settings.php:34
+msgid "16px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:110
+#: ../lib/pz-linkcard-settings.php:39
+msgid "50%"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:114
+msgid "Display SNS Count"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:126
+msgid "X (Twitter)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:126
+#: ../lib/pz-linkcard-settings-display.php:138
+msgid "* number is not updated"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:131
+msgid "Change the unit of measure to \"tweets\"."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:138
+msgid "Facebook"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:145
+msgid "Hatena"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-display.php:152
+msgid "Pocket"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:4
+msgid "Convert Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:7
+msgid "Convert from Text Link"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:12
+msgid "Convert lines with text link only to Linkcard."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:17
+msgid "Convert from URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:22
+msgid "Convert lines with URL only to Linkcard."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:27
+msgid "Do Shortcode"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:32
+msgid "Force shortcode development."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:37
+msgid "External Link Only"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:42
+msgid "Convert only external links."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:49
+msgid "Editor Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:52
+msgid "Add Insert Button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:57
+msgid "Add insert button to visual editor."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:62
+msgid "Add Quick Tag"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:67
+msgid "Add quick tag button to text editor."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:72
+msgid "Clear Excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:77
+msgid "If TITLE parameter is specified, EXCERPT is also cleared."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:84
+msgid "Shortcode Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:87
+msgid "ShortCode 1"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:88
+#: ../lib/pz-linkcard-settings-editor.php:105
+#: ../lib/pz-linkcard-settings-editor.php:109
+#: ../lib/pz-linkcard-settings-editor.php:113
+msgid "Case-sensitive"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:91
+msgid "Use InLineText"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:95
+msgid "No use"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:96
+msgid "Use to excerpt"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:97
+msgid "Use to title"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:100
+msgid "This setting applies only to the Shortcode1"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:104
+msgid "ShortCode 2"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:108
+msgid "ShortCode 3"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:112
+msgid "ShortCode 4"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:116
+msgid "Example Entry"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:118
+#: ../lib/pz-linkcard-settings-etc.php:43
+#: ../lib/pz-linkcard-settings-etc.php:52
+msgid "ex1."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:118
+msgid "Specify only URL parameters."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:119
+#: ../lib/pz-linkcard-settings-etc.php:44
+#: ../lib/pz-linkcard-settings-etc.php:53
+msgid "ex2."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:119
+msgid "Specify URL and title parameters."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:120
+msgid "ex3."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:120
+msgid "Specify URL, title and content parameters."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-editor.php:121
+msgid ""
+"For any shortcode you can change the title and excerpt with `title` "
+"parameter and `content` parameter"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-error.php:6
+msgid ""
+"The shortcode description is incorrect. Please open the \"Linked Articles\" "
+"section and correct it."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-error.php:28
+msgid "Error Reset"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-error.php:30
+msgid "Reset"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-error.php:31
+msgid "Cancel the error condition."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-error.php:32
+msgid ""
+"* If you have not corrected the error, you may still get an error even if "
+"you cancel the error."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:4
+msgid "Stylesheet Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:7
+msgid "Stylesheet URL to Add"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:8 ../lib/pz-linkcard-settings-etc.php:42
+#: ../lib/pz-linkcard-settings-etc.php:51
+msgid "ex."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:11
+msgid "Stylesheet Text to Add"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:17
+msgid "Stylesheet Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:21
+#: ../lib/pz-linkcard-settings-etc.php:25
+msgid "CSS File URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:25
+msgid "(Compressed)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:29
+msgid "Stylesheet Template File"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:36
+msgid "Web-API Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:39
+msgid "Site Icon API"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:42
+msgid "%DOMAIN% replace to domain name."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:42
+msgid "%DOMAIN_URL% replace to domain URL."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:42
+#: ../lib/pz-linkcard-settings-etc.php:51
+msgid "%URL% replace to URL."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:48
+msgid "Thumbnail API"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:59
+msgid "Image Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:62
+msgid "Image Cache URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:65
+#: ../lib/pz-linkcard-settings-etc.php:85
+msgid "Schemes (http and https) are omitted."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:66
+#: ../lib/pz-linkcard-settings-etc.php:86
+msgid "Used"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:66
+#: ../lib/pz-linkcard-settings-etc.php:86
+msgid ": "
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:70
+msgid "Image Cache Directory"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:79
+msgid "Survey Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:82
+msgid "Log URL"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:87
+#: ../lib/pz-linkcard-settings-initialize.php:35
+#: ../lib/pz-linkcard-settings-initialize.php:45
+msgid "(Unimplemented)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:87
+msgid "Clear LOG File"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-etc.php:91
+msgid "Log Directory"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:4
+#: ../lib/pz-linkcard-settings.php:431
+msgid "Initialize"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:7
+msgid "Initialize Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:10
+msgid "Reset the \"Settings\" to the initial value."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:14
+msgid "Initialization Exception"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:19
+msgid "Do not initialize \"Survey Mode\" and \"Administrator Mode\"."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:27
+msgid "Deletion Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:30
+msgid "Delete Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:35
+msgid "When deleting a plugin, also delete its settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:40
+msgid "Delete DataBase"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-initialize.php:45
+msgid "When deleting a plugin, also delete it from the database."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:4
+msgid "Letter Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:8
+msgid "Letter Color"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:9
+msgid "Outline Color"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:11
+msgid "Size"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:12
+msgid "Line Height"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:13
+msgid "Line Limit"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:14
+msgid "Length"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:15
+msgid "Bold"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:16
+msgid "Italic"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:17
+msgid "Underline"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:18
+msgid "Underline<br>On Hover"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:25
+msgid "Date"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:26
+msgid "Header Text"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:27
+msgid "More Button"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:29
+msgid "Added Text"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:30 ../pz-linkcard.php:1828
+#: ../pz-linkcard.php:1832
+msgid "Category"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-letter.php:69
+#: ../lib/pz-linkcard-settings-letter.php:71
+#: ../lib/pz-linkcard-settings-letter.php:79
+#: ../lib/pz-linkcard-settings-letter.php:81
+msgid "px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:4
+msgid "Multi Site Information"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:5
+#: ../lib/pz-linkcard-settings-multisite.php:55
+msgid "*** Cannot be changed ***"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:8
+#: ../lib/pz-linkcard-settings.php:428
+msgid "Multi Site"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:11
+msgid "Disabled"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:12
+msgid "Enabled"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:17
+msgid "Type"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:20
+msgid "Subdirectories"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:21
+msgid "Subdomains"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:26
+msgid "Current Blog ID"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:32
+msgid "Number of Sites"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:42
+msgid "Link to SubSite"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:46
+msgid "Treat links to subsites as external links."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:54
+msgid "Site List"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:59
+msgid "Current"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-multisite.php:60
+msgid "Blog ID"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:4
+msgid "Position Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:8
+msgid "Link the Whole"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:11
+msgid "Enclose the entire card at anchor."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:15
+msgid "Resize"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:20
+msgid "Adjust thumbnail and letter size according to width."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:30
+#: ../lib/pz-linkcard-settings-position.php:47
+msgid "Margin top"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:38
+#: ../lib/pz-linkcard-settings-position.php:79
+msgid "Margin left"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:64
+#: ../lib/pz-linkcard-settings-position.php:101
+msgid "Upper Side"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:65
+msgid "Above the Title"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:66
+msgid "Under Side"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:69
+msgid "Use SiteName"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:92
+#: ../lib/pz-linkcard-settings.php:420
+msgid "Position"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:99
+msgid "Right Side"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:100
+msgid "Left Side"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:116
+#: ../lib/pz-linkcard-settings-position.php:136
+msgid "Height"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:146
+#: ../lib/pz-linkcard-settings-position.php:167
+msgid "Margin right"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:156
+#: ../lib/pz-linkcard-settings-position.php:178
+msgid "Margin bottom"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings-position.php:174
+msgid "Centering"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:4
+msgid "It is common with setting Internal-card"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "1px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "3px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "5px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "7px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "9px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "10px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "11px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "13px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "14px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "15px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "17px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "18px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "19px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:17
+#: ../lib/pz-linkcard-settings.php:35
+msgid "20px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "21px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "22px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "23px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:18
+#: ../lib/pz-linkcard-settings.php:36
+msgid "24px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "25px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "26px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "27px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "28px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "29px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "30px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "31px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:19
+#: ../lib/pz-linkcard-settings.php:37
+msgid "32px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "33px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "34px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "35px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "36px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "37px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "38px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "39px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:20
+msgid "40px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "41px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "42px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "43px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "44px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "45px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "46px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "47px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:21
+msgid "48px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "49px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "50px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "51px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "52px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "53px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "54px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "55px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:22
+msgid "56px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "57px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "58px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "59px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "60px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "61px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "62px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7
+msgid "63px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:7 ../lib/pz-linkcard-settings.php:23
+#: ../lib/pz-linkcard-settings.php:38
+msgid "64px"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:11
+msgid "Not defined"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:12
+msgid "0"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:45
+msgid "Solid"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:46
+msgid "Dotted"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:47
+msgid "Dashed"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:48
+msgid "Double"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:49
+msgid "Groove"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:50
+msgid "Ridge"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:51
+msgid "Inset"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:52
+msgid "Outset"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:58
+msgid "All Client"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:59
+msgid "Other Than Mobile"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:174 ../pz-linkcard.php:2682
+msgid "Manager"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:176 ../pz-linkcard.php:2554
+#: ../pz-linkcard.php:2675
+msgid "Pz-LinkCard Settings"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:212
+msgid "The plugin may have been updated."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:220
+#, php-format
+msgid ""
+"Undefined key \"%s\" in Properties.<br>It may be a glitch. Please inform the "
+"developer. (%s)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:225
+#, php-format
+msgid ""
+"Undefined key \"%s\" in DEFAULTS.<br>It may be a glitch. Please inform the "
+"developer. (%s)"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:246
+msgid "Could not retrieve the content to be changed."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:257
+msgid "Succeeded in saving the settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:259
+msgid "The settings have not changed."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:276
+msgid "Succeeded in initialize the settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:278
+msgid "Failed to initialize the settings."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:307
+msgid "Updated the appearance of the LinkCard."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:310
+msgid "Failed to save CSS-File."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:313
+msgid "Failed to call CSS-Template."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:332
+msgid "Popozure Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:333
+msgid "Pz-LinkCard Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:334
+msgid "WordPress.org Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:335
+msgid "Twitter Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:336
+msgid "X Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:337
+msgid "Amazon Logo"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:349
+msgid "Version"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:418
+msgid "Error"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:421
+msgid "Display"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:422
+msgid "Letter"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:423
+msgid "External Link"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:424
+msgid "Internal Link"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:425
+msgid "Same Page Link"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:426
+msgid "Link Check"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:427
+msgid "Editor"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:429
+msgid "Advanced"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:430
+msgid "etc."
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:432
+msgid "Admin"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:455
+msgid "Scroll to the top"
+msgstr ""
+
+#: ../lib/pz-linkcard-settings.php:455
+msgid "^<br>Top"
+msgstr ""
+
+#: ../pz-linkcard.php:584
+msgid "-"
+msgstr ""
+
+#: ../pz-linkcard.php:584
+msgid "Incorrect URL specification."
+msgstr ""
+
+#: ../pz-linkcard.php:1023
+#, php-format
+msgid "%d tweet"
+msgstr ""
+
+#: ../pz-linkcard.php:1023
+#, php-format
+msgid "%d tweets"
+msgstr ""
+
+#: ../pz-linkcard.php:1025
+#, php-format
+msgid "%d post"
+msgstr ""
+
+#: ../pz-linkcard.php:1025
+#, php-format
+msgid "%d posts"
+msgstr ""
+
+#: ../pz-linkcard.php:1029
+#, php-format
+msgid "%d share"
+msgstr ""
+
+#: ../pz-linkcard.php:1029
+#, php-format
+msgid "%d shares"
+msgstr ""
+
+#: ../pz-linkcard.php:1032
+#, php-format
+msgid "%d user"
+msgstr ""
+
+#: ../pz-linkcard.php:1032
+#, php-format
+msgid "%d users"
+msgstr ""
+
+#: ../pz-linkcard.php:1035
+#, php-format
+msgid "%d pocket"
+msgstr ""
+
+#: ../pz-linkcard.php:1035
+#, php-format
+msgid "%d pockets"
+msgstr ""
+
+#: ../pz-linkcard.php:1094 ../pz-linkcard.php:1097 ../pz-linkcard.php:1100
+msgid "&#x1f552;&#xfe0f;"
+msgstr ""
+
+#: ../pz-linkcard.php:1100
+msgid "&#x1F501;&#xfe0f;"
+msgstr ""
+
+#: ../pz-linkcard.php:1828 ../pz-linkcard.php:1832 ../pz-linkcard.php:1845
+#: ../pz-linkcard.php:1849
+msgid "‘"
+msgstr ""
+
+#: ../pz-linkcard.php:1828 ../pz-linkcard.php:1832 ../pz-linkcard.php:1845
+#: ../pz-linkcard.php:1849
+msgid "’"
+msgstr ""
+
+#: ../pz-linkcard.php:1829 ../pz-linkcard.php:1846
+msgid "Count"
+msgstr ""
+
+#: ../pz-linkcard.php:1833 ../pz-linkcard.php:1850
+msgid "Not Found"
+msgstr ""
+
+#: ../pz-linkcard.php:1845 ../pz-linkcard.php:1849
+msgid "Tag"
+msgstr ""
+
+#: ../pz-linkcard.php:2540
+msgid "[Pz] LinkCard2 Manager"
+msgstr ""
+
+#: ../pz-linkcard.php:2541
+msgid "[Pz] LinkCard2 Settings"
+msgstr ""
+
+#: ../pz-linkcard.php:2543
+msgid "[Pz] LinkCard Manager"
+msgstr ""
+
+#: ../pz-linkcard.php:2544
+msgid "[Pz] LinkCard Settings"
+msgstr ""
+
+#: ../pz-linkcard.php:2629
+msgid "Linkcard"
+msgstr ""
+
+#: ../pz-linkcard.php:2629
+msgid "Make Linkcard"
+msgstr ""
